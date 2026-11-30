@@ -3,9 +3,6 @@
 > Bu dosyayı **her projenin "Project knowledge" alanına** yükle. Bütün çalışanlar şirketi buradan tanır.
 > Bir şey değişirse yalnızca bu dosyayı güncelle, projelerdeki eski sürümü yenisiyle değiştir.
 
-## Açık kalan bilgiler
-- [ ] Media Kit'in **fiyatlı sürümü** Sponsorluk projesine yüklenecek (fiyatsız sürüm markalara gönderilen)
-
 ---
 
 ## Kim
@@ -60,7 +57,15 @@ Bütün çalışanlar için:
 - **Şablon Kütüphanesi:** Google Drive'daki "📚 Şablon Kütüphanesi — Gülcan & Claude". Kural: boş sayfadan başlanmaz, her iş bir şablonla başlar.
 
 ## Sponsorluk (Media Kit 2026)
-**Paketler:** Shorts tanıtımı (30–60 sn dikey) · Video veya canlı yayın içi tanıtım (60 sn sözlü + açıklamada link + sabitlenmiş yorum) · Aylık paket (2 video/canlı içi tanıtım + 2 Shorts + topluluk gönderisi — en avantajlı) · Uzman konuk canlı yayını (45–60 dk soru-cevap, kalıcı kayıt + 2 Shorts + link; ilk iş birliğine tanıtım fiyatı)
+**Paketler ve başlangıç fiyatları (USD):**
+| Paket | İçerik | Fiyat |
+|---|---|---|
+| Shorts tanıtımı | Markaya özel 30–60 sn dikey video | $75 |
+| Video veya canlı yayın içi tanıtım | 60 sn sözlü tanıtım + açıklamada link + sabitlenmiş yorum | $150 |
+| Aylık paket (en avantajlı) | 2 video/canlı içi tanıtım + 2 Shorts + topluluk gönderisi | $350 |
+| Uzman konuk canlı yayını | 45–60 dk canlı soru-cevap, kalıcı kayıt + 2 Shorts + açıklamada link | $500 (ilk iş birliğinde $300) |
+
+Fiyatlar başlangıç fiyatıdır; uzun dönemli iş birliklerinde indirim. Media Kit'in iki sürümü var: **fiyatlı** (fiyatı açıkça paylaşmak istenen markalara) ve **fiyatsız** ("size özel teklif" denilecek markalara).
 **Süreç:** Tanışma → metin onayı (yayından önce markaya) → yayın → 7 gün sonra izlenme ve tıklama raporu
 **Kurallar:** Tüm tanıtımlar Türkçe ve Gülcan'ın sesiyle. "Ücretli tanıtım" YouTube ve FTC kurallarına göre açıkça belirtilir. Uzun dönemli iş birliklerinde indirim.
 **Uygun sektörler (öncelik ABD'deki Türk toplumu):** ABD'deki Türklere hizmet verenler (göçmenlik hukuku, vize danışmanlığı, emlak, sigorta, para transferi, bankacılık, vergi/muhasebe, eğitim), finans uygulamaları.
