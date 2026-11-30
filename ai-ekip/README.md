@@ -1,6 +1,6 @@
 # Yapay Zekâ Ekibi — Gulcan Sevindik Media LLC
 
-15 çalışan, 7 departman, maaş yok. Her çalışan claude.ai'de ayrı bir **Proje**: kendi talimatı, kendi dosyaları, kendi sohbet geçmişi var.
+17 çalışan, 8 departman, maaş yok. Her çalışan claude.ai'de ayrı bir **Proje**: kendi talimatı, kendi dosyaları, kendi sohbet geçmişi var.
 
 ```
 SEN işi söylüyorsun → CEO işi dağıtıyor → ekipler işi yapıyor → sana tek sayfa rapor dönüyor
@@ -12,7 +12,7 @@ SEN işi söylüyorsun → CEO işi dağıtıyor → ekipler işi yapıyor → s
 |---|---|
 | [`00-sirket-profili.md`](00-sirket-profili.md) | Şirket bilgisi — **her projeye** yüklenir |
 | [`01-ekip-plani.md`](01-ekip-plani.md) | Şirket şeması, zincirler, haftalık ritim |
-| [`calisanlar/`](calisanlar/) | 15 çalışanın talimatı (kopyala-yapıştır hazır) |
+| [`calisanlar/`](calisanlar/) | 17 çalışanın talimatı (kopyala-yapıştır hazır) |
 | [`claude-code/`](claude-code/) | **Otomatik sürüm**: zamanlanmış çalışmalar, `/ekip` komutu, Drive raporları |
 
 ## Kurulum — ilk gün ~60 dk
@@ -54,8 +54,8 @@ Hepsini birden kurma. İlk hafta çekirdek ekiple başla:
 
 3–4 işten sonra çalışan istediğin gibi çalışır. Talimata eklenen her düzeltme kalıcıdır; sohbette söylenen değildir.
 
-### 4 · İkinci hafta: kalan 10 çalışan
-06–15 arası. **15 · Türkçe Dünya** her hafta Salı teslimi olduğu için ilk sıraya al. Sırası önemli değil; en çok vakit kaybettiğin işten başla.
+### 4 · İkinci hafta: kalan 12 çalışan
+06–17 arası. **15 · Türkçe Dünya** her hafta Salı teslimi olduğu için ilk sıraya al. Sırası önemli değil; en çok vakit kaybettiğin işten başla.
 
 ## Günlük kullanım
 
@@ -91,7 +91,7 @@ Bir dosyayı projeye yüklemeden önce:
 
 ## Ölçek
 
-Bu 15 kişilik çekirdek ekip. Bir departman darboğaz olursa böl:
+Bu 17 kişilik çekirdek ekip. Bir departman darboğaz olursa böl:
 - **Shorts** → Shorts Kesici + Shorts Başlık Yazarı
 - **Sosyal Medya** → Instagram + X + LinkedIn (3 ayrı çalışan)
 - **Sponsorluk** → Teklif Değerlendirici + Proaktif Satış

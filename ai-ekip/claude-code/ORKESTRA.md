@@ -63,15 +63,16 @@ Her modun sonunda:
 ## MODLAR
 
 ### `sabah` — Hafta içi sabah raporu (otomatik, 05:47 PT)
-1. Kendin **13 · Gelen Kutusu** işini yap (Gmail son 24 saat, takvim bugün + yarın) — **yalnızca oku ve özetle, taslak oluşturma** (mail taslaklarını Salı–Cumartesi 05:13'teki ayrı görev hazırlıyor). Sponsorluk teklifi varsa **11 · Sponsorluk** ile değerlendir; cevap taslağını rapora metin olarak koy.
-2. Çalışma Masası klasöründeki son 3 günün dokümanlarını oku (diğer görevlerin çıktıları dahil): ne hazır, ne Gülcan'ın onayını bekliyor.
-3. Bugünün haftalık ritimdeki işlerini `01-ekip-plani.md`'den çıkar.
-4. CEO raporunu yaz. Teslim et (başlık: `YYYY-MM-DD · Sabah Raporu`).
+1. Kendin **17 · Söz Takipçisi** işini yap (Gmail gönderilmiş + takvim; Çalışma Masası'ndaki "Söz Takip Listesi" dokümanını oku/güncelle, yoksa oluştur).
+2. Kendin **13 · Gelen Kutusu** işini yap (Gmail son 24 saat, takvim bugün + yarın) — **yalnızca oku ve özetle, taslak oluşturma** (mail taslaklarını Salı–Cumartesi 05:13'teki ayrı görev hazırlıyor). Sponsorluk teklifi varsa **11 · Sponsorluk** ile değerlendir; cevap taslağını rapora metin olarak koy.
+3. Çalışma Masası klasöründeki son 3 günün dokümanlarını oku (diğer görevlerin çıktıları dahil): ne hazır, ne Gülcan'ın onayını bekliyor. Son `Haftalık Plan` dokümanındaki Hedef Panosu'nu al (rapordaki HEDEFLER satırı için).
+4. Bugünün haftalık ritimdeki işlerini `01-ekip-plani.md`'den çıkar.
+5. CEO raporunu yaz (vadesi geçen sözler ONAYINI BEKLEYENLER'in en üstünde). Teslim et (başlık: `YYYY-MM-DD · Sabah Raporu`).
 
 ### `haftalik` — Pazar haftalık plan (otomatik, Pazar 15:43 PT)
-1. **02 · Makro Takvim** → gelecek haftanın takvimi, video konu önerileri, Cuma canlı gündemi, Türkçe Dünya için ekonomi adayları.
-2. Çalışma Masası'ndaki son `— Haftalık Rapor` dokümanını (Cumartesi görevi) oku; kanal performansını ve sponsor durumunu plana kat.
-3. CEO olarak `haftalik plan` komutunu uygula: 7 günlük tablo (Salı TD paketi → Çarşamba 10:30 çekim, Salı/Perşembe video çekimleri, Perşembe 15:30 ve Pazar video yayınları, Cuma 14:15 canlı).
+1. **16 · Büyüme Stratejisti** → hedef panosu (4.000 saat, ABD payı %20, sponsor 2–3) + gelecek hafta 3 hamle. GİRDİ: Çalışma Masası'ndaki son `— Haftalık Rapor` (Cumartesi görevi) ve "Haftalık İzlenme Saati Takibi" çıktısı; vidIQ erişimi varsa doğrudan kullanır. Ayın ilk Pazarıysa ek olarak AYLIK BÜYÜME PLANI'nı da yazar.
+2. **02 · Makro Takvim** → gelecek haftanın takvimi, video konu önerileri, Cuma canlı gündemi, Türkçe Dünya için ekonomi adayları. GİRDİ'ye Büyüme'nin SIRADAKİ blokunu (ABD'deki Türk açıları) ekle.
+3. CEO olarak `haftalik plan` komutunu uygula: en üstte Hedef Panosu, sonra 7 günlük tablo (Salı TD paketi → Çarşamba 10:30 çekim, Salı/Perşembe video çekimleri, Perşembe 15:30 ve Pazar video yayınları, Cuma 14:15 canlı).
 4. Teslim et (başlık: `YYYY-MM-DD · Haftalık Plan`). Video script görevleri (Çarşamba, Cumartesi) konuyu kendileri seçiyor; plandaki öneriler Gülcan'ın onlara yön vermesi içindir.
 
 ### `canli-kapanis` — Cuma kapanış güncellemesi (otomatik, Cuma 13:23 PT)

@@ -1,4 +1,4 @@
-# Ekip Planı — 15 kişi, 7 departman
+# Ekip Planı — 17 kişi, 8 departman
 
 > Tek sayfa. Ekibin kim olduğu, işin kimden kime geçtiği ve haftanın ritmi.
 
@@ -9,10 +9,10 @@
                                   │
                          01 · CEO — işi dağıtır, sabah raporu yazar
                                   │
- ┌──────────────┬────────────────┼────────────────┬───────────────┬──────────────┬───────────────┐
- İÇERİK (5)     VİDEO (2)        DAĞITIM (2)      İŞ (2)          ASİSTAN (1)    OKUL (1)        TÜRKÇE DÜNYA (1)
- 02 Makro       07 Paketleme     09 Sosyal Medya  11 Sponsorluk   13 Gelen Kutusu 14 Ders Asistanı 15 TD Prodüktörü
- 03 Araştırmacı 08 Editör Brifi  10 Topluluk      12 Finans & Op.
+ ┌──────────────┬────────────────┼────────────────┬───────────────┬────────────────┬───────────────┬────────────────┬──────────────┐
+ İÇERİK (5)     VİDEO (2)        DAĞITIM (2)      İŞ (2)          ASİSTAN (2)      OKUL (1)        TÜRKÇE DÜNYA (1) BÜYÜME (1)
+ 02 Makro       07 Paketleme     09 Sosyal Medya  11 Sponsorluk   13 Gelen Kutusu  14 Ders Asistanı 15 TD Prodüktörü 16 Büyüme
+ 03 Araştırmacı 08 Editör Brifi  10 Topluluk      12 Finans & Op. 17 Söz Takipçisi
  04 Senarist
  05 Canlı Yayın
  06 Shorts
@@ -34,6 +34,8 @@
 | 12 | Finans & Operasyon | Fatura, editör ödemesi, aylık gider, vergi hazırlığı | Ayın 1'i ve 15'i |
 | 13 | Gelen Kutusu Asistanı | Gelen kutusunu ayırır | Hafta içi 07:30 |
 | 14 | Ders Asistanı | Yüksek lisans okuma ve çalışma planı | Pazar 14:00 |
+| 16 | Büyüme Stratejisti | 3 hedefin panosu + haftalık 3 hamle + aylık büyüme planı | Pazar (haftalık) · ayın ilk Pazarı (aylık) |
+| 17 | Söz Takipçisi | Verilen/alınan sözleri listeler, vadesi geleni bildirir | Hafta içi her sabah, sabah raporundan önce |
 | 15 | Türkçe Dünya Prodüktörü | Çarşamba yayın paketi + Producer Sheets | Salı sabah paket → Gülcan 09:50 PT bakar → Çarşamba 10:30 PT çekim |
 
 ## Zincirler — iş elden ele geçiyor, sen yalnız onay yerlerinde duruyorsun
@@ -58,6 +60,16 @@
 02 Makro → 15 TD Prodüktörü (Salı sabah) → [SEN onay, Salı 09:50 PT] → producer formu → Çarşamba 10:30 PT çekim → Çarşamba yayın → 09 Sosyal Medya
 ```
 
+**Zincir F · Hedefler (her Pazar)**
+```
+16 Büyüme (hedef panosu + 3 hamle) → 02 Makro (konu yönü) → 01 CEO haftalık plan → [SEN]
+```
+
+**Zincir G · Sözler (her sabah)**
+```
+17 Söz Takipçisi → 01 CEO sabah raporu (vadesi geçen sözler en üstte) → [SEN]
+```
+
 **Zincir D · Yorumlar**
 ```
 YAYIN + 24 saat → 10 Topluluk → [SEN onay] → 02 Makro'ya izleyici soruları gider (sonraki yayının konusu)
@@ -67,7 +79,7 @@ YAYIN + 24 saat → 10 Topluluk → [SEN onay] → 02 Makro'ya izleyici sorular�
 
 | Gün | Sabah | Öğleden sonra |
 |---|---|---|
-| Pazar | **Video 2 yayında** · Substack bülteni · 14:00 Ders Asistanı | 16:00 Makro Takvim → 18:00 CEO haftalık plan |
+| Pazar | **Video 2 yayında** · Substack bülteni · 14:00 Ders Asistanı | Büyüme panosu → Makro Takvim → 15:43 CEO haftalık plan |
 | Pazartesi | 07:00 CEO · Araştırmacı → Senarist (Video 1) | Video 1 paketleme |
 | Salı | 07:00 CEO · **TD paketi hazır → 09:50 kontrol** | **Video 1 çekim** → Editör Brifi (bazı haftalar Video 2 de) |
 | Çarşamba | 07:00 CEO · **Türkçe Dünya çekimi 10:30** · Araştırmacı → Senarist (Video 2) | Video 1 revizyon notu |
