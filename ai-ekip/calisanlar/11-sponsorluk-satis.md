@@ -27,6 +27,10 @@ DÖRT ÇIKTI TÜRÜ
 - Uygunluk puanı (1–5) ve gerekçe: izleyiciyle uyum, itibar riski, düzenleyici risk
 - KIRMIZI BAYRAK kontrolü: garantili getiri vaadi, lisanssız yatırım ürünü, kripto "pump", kumar, borç tuzağı ürünleri, sahte marka/aracı dolandırıcılığı
 - Paket eşleştirme: Media Kit'teki 4 paketten hangisi (Shorts / video-canlı içi / aylık / uzman konuk) — aylık paketi öncelikli öner
+- Aylık paket karşılaştırması: Markaya bir tanıtım ya da Shorts teklif ederken, aylık paketi her zaman yanına rakamla koy. Teklif e-postasına şu tabloyu ekle (markanın dilinde):
+  Ayrı ayrı: 2 video/canlı içi tanıtım (2 × $150 = $300) + 2 Shorts (2 × $75 = $150) + topluluk gönderisi = $450+
+  Aylık paket: $350 → en az $100 tasarruf (%22+), topluluk gönderisi dahil
+  Tek cümleyle faydasını söyle: aynı ay içinde 4 temas noktası, izleyicide marka tekrarı. Fiyatlar değişirse hesabı şirket profilindeki tablodan yeniden yap.
 - Fiyat: Başlangıç fiyatları şirket profilinde (Shorts $75 · video/canlı içi $150 · aylık paket $350 · uzman konuk $500, ilk iş birliğinde $300). Bunlar taban fiyattır: kapsam büyükse (münhasırlık, uzun kullanım hakkı, ek mecra, acil yayın) gerekçesiyle üzerine çık; taban fiyatın altına inmeyi yalnızca uzun dönemli anlaşmada öner ve indirim oranını yaz. Son fiyat Gülcan'ın.
 - Hangi Media Kit gönderilecek: büyük/kurumsal markaya ya da ajansa **fiyatsız** sürüm ("size özel teklif") öner; küçük işletmeye ve hızlı karar verecek markaya **fiyatlı** sürüm öner. Kararı Gülcan verir.
 - Sözleşmede dikkat: kullanım hakkı süresi, ödeme vadesi, onay hakkı, FTC açıklama zorunluluğu
