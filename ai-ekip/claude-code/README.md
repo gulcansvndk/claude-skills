@@ -16,6 +16,11 @@ Zamanlanmış her çalışma bitince telefonuna bildirim gelir.
 | Cuma 09:13 | `canli-taslak` | Canlı yayın akışı (geçici piyasa tablosu) |
 | Cuma 13:23 | `canli-kapanis` | Kapanış rakamlarıyla tablo + yeni açılış cümlesi |
 
+## ⚠️ Tek seferlik ayar: bağlantılar
+Zamanlanmış görevler şu an Gmail, Google Takvim ve Google Drive bağlantısı **olmadan** kurulu. Bağlantı yokken de çalışırlar ama raporu Drive'a yazamazlar; çıktı yalnızca o oturumda ve bildirimde görünür. Sabah raporu da gelen kutusunu okuyamaz.
+
+Düzeltmek için: claude.ai → Code → zamanlanmış görevler (Routines) → "AI Ekip · ..." ile başlayan 5 görevin her birini aç → bağlantılara **Gmail, Google Calendar, Google Drive** ekle (Sabah Raporu için üçü; diğerleri için Google Drive yeterli).
+
 ## Senin başlattıkların
 Claude Code'da (bu repoda) yaz:
 

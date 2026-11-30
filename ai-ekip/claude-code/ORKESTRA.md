@@ -49,7 +49,8 @@ Her modun sonunda:
    - Başlık: `YYYY-MM-DD · <MOD ADI>` (ör. `2026-12-01 · Sabah Raporu`)
    - İçerik (`textContent`, `contentMimeType: text/markdown`): en üstte **tek sayfa CEO raporu**, altında `---` ile ayrılmış her çalışanın tam çıktısı (başlık: çalışan adı).
 2. Oturumdaki son mesajın: raporun kendisi (tek sayfa) + Drive dokümanının bağlantısı.
-3. Drive erişimi yoksa: aynı içeriği `ai-ekip/ciktilar/YYYY-MM-DD-<mod>.md` dosyasına yaz ve son mesajda göster. **Commit/push etme.**
+3. **Drive erişimi yoksa** (oturumda `mcp__Google_Drive__*` araçları yok): Gülcan çıktıyı yalnızca bu oturumda görebilir. Son mesajına raporun tamamını VE her çalışanın tam çıktısını yaz (kısaltma). En üste tek satır ekle: "⚠️ Drive bağlantısı yok — çıktı yalnızca bu oturumda." **Commit/push etme.**
+4. **Gmail/Takvim erişimi yoksa:** `sabah` modunda gelen kutusu ve takvim adımını atla, raporun RİSK/ENGEL bölümüne "Gmail/Takvim bağlantısı yok" yaz ve kalan adımlarla devam et.
 
 Önceki günlerin durumunu bilmen gerekirse (açık onaylar, haftanın seçilen konuları) çıktı klasöründeki son dokümanları ara ve oku.
 
