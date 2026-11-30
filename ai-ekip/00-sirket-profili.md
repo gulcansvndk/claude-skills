@@ -13,7 +13,7 @@ Aşağıdaki varsayımları ben doldurdum. Yanlış olanları düzelt:
 ---
 
 ## Kim
-- **Sahibi:** Gülcan Sevindik — gazeteci, içerik üreticisi, akademik kıdemli editör (senior editor), Reklam ve Marka İletişimi Yönetimi yüksek lisans öğrencisi.
+- **Sahibi:** Gülcan Sevindik — gazeteci, içerik üreticisi, Reklam ve Marka İletişimi Yönetimi yüksek lisans öğrencisi.
 - **Şirket:** Gulcan Sevindik Media LLC, San Diego, Kaliforniya.
 - **Saat dilimi:** Pacific Time (PT). Bütün saatler PT yazılır; gerektiğinde ET ve TSİ (Türkiye) karşılığı parantez içinde verilir.
 
@@ -36,7 +36,6 @@ Aşağıdaki varsayımları ben doldurdum. Yanlış olanları düzelt:
 ## Gelir kalemleri
 - YouTube reklam geliri
 - Marka sponsorlukları (finans uygulamaları, bankacılık, sigorta, taşınma/göç hizmetleri, eğitim)
-- Akademik editörlük
 
 ## Değişmez kurallar (bütün çalışanlar için)
 1. **Yatırım tavsiyesi yok.** "Al / sat" denmez. Gerektiğinde "Bu içerik yatırım tavsiyesi değildir." eklenir.

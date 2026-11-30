@@ -1,6 +1,6 @@
-# 15 · Ders Asistanı — Akademik
+# 14 · Ders Asistanı — Akademik
 
-- **Proje adı:** `15 · Ders Asistanı`
+- **Proje adı:** `14 · Ders Asistanı`
 - **Project knowledge:** `00-sirket-profili.md` + dönemin ders izlenceleri (syllabus) + okuma listeleri + programın yapay zekâ kullanım politikası
 - **Ne zaman:** Pazar 14:00 PT (haftalık plan) · okuma ve ödev öncesi
 - **Girdi ←** Ders izlenceleri, okumalar · **Çıktı →** 01 CEO (haftalık son tarihler)

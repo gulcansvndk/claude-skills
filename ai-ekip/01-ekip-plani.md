@@ -1,4 +1,4 @@
-# Ekip Planı — 15 kişi, 6 departman
+# Ekip Planı — 14 kişi, 6 departman
 
 > Tek sayfa. Ekibin kim olduğu, işin kimden kime geçtiği ve haftanın ritmi.
 
@@ -10,9 +10,9 @@
                          01 · CEO — işi dağıtır, sabah raporu yazar
                                   │
  ┌──────────────┬────────────────┼────────────────┬───────────────┬──────────────┐
- İÇERİK (5)     VİDEO (2)        DAĞITIM (2)      İŞ (2)          ASİSTAN (1)    AKADEMİK (2)
- 02 Makro       07 Paketleme     09 Sosyal Medya  11 Sponsorluk   13 Gelen Kutusu 14 Editör Asist.
- 03 Araştırmacı 08 Editör Brifi  10 Topluluk      12 Finans & Op.                 15 Ders Asistanı
+ İÇERİK (5)     VİDEO (2)        DAĞITIM (2)      İŞ (2)          ASİSTAN (1)    OKUL (1)
+ 02 Makro       07 Paketleme     09 Sosyal Medya  11 Sponsorluk   13 Gelen Kutusu 14 Ders Asistanı
+ 03 Araştırmacı 08 Editör Brifi  10 Topluluk      12 Finans & Op.
  04 Senarist
  05 Canlı Yayın
  06 Shorts
@@ -33,8 +33,7 @@
 | 11 | Sponsorluk & Satış | Marka tekliflerini değerlendirir, teklif yazar | Teklif geldikçe |
 | 12 | Finans & Operasyon | Fatura, editör ödemesi, aylık gider, vergi hazırlığı | Ayın 1'i ve 15'i |
 | 13 | Gelen Kutusu Asistanı | Gelen kutusunu ayırır | Hafta içi 07:30 |
-| 14 | Akademik Editör Asistanı | Dergi yazışma taslakları ve kontrol listeleri | İhtiyaç oldukça |
-| 15 | Ders Asistanı | Yüksek lisans okuma ve çalışma planı | Pazar 14:00 |
+| 14 | Ders Asistanı | Yüksek lisans okuma ve çalışma planı | Pazar 14:00 |
 
 ## Zincirler — iş elden ele geçiyor, sen yalnız onay yerlerinde duruyorsun
 

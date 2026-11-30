@@ -1,6 +1,6 @@
 # Yapay Zekâ Ekibi — Gulcan Sevindik Media LLC
 
-15 çalışan, 6 departman, maaş yok. Her çalışan claude.ai'de ayrı bir **Proje**: kendi talimatı, kendi dosyaları, kendi sohbet geçmişi var.
+14 çalışan, 6 departman, maaş yok. Her çalışan claude.ai'de ayrı bir **Proje**: kendi talimatı, kendi dosyaları, kendi sohbet geçmişi var.
 
 ```
 SEN işi söylüyorsun → CEO işi dağıtıyor → ekipler işi yapıyor → sana tek sayfa rapor dönüyor
@@ -12,7 +12,7 @@ SEN işi söylüyorsun → CEO işi dağıtıyor → ekipler işi yapıyor → s
 |---|---|
 | [`00-sirket-profili.md`](00-sirket-profili.md) | Şirket bilgisi — **her projeye** yüklenir |
 | [`01-ekip-plani.md`](01-ekip-plani.md) | Şirket şeması, zincirler, haftalık ritim |
-| [`calisanlar/`](calisanlar/) | 15 çalışanın talimatı (kopyala-yapıştır hazır) |
+| [`calisanlar/`](calisanlar/) | 14 çalışanın talimatı (kopyala-yapıştır hazır) |
 
 ## Kurulum — ilk gün ~60 dk
 
@@ -43,8 +43,8 @@ Hepsini birden kurma. İlk hafta çekirdek ekiple başla:
 
 Çıktının sonundaki **SIRADAKİ:** blokunu kopyala → `03 · Araştırmacı` projesine yapıştır. Zincir böyle ilerler.
 
-### 4 · İkinci hafta: kalan 10 çalışan
-06–15 arası. Sırası önemli değil; en çok vakit kaybettiğin işten başla.
+### 4 · İkinci hafta: kalan 9 çalışan
+06–14 arası. Sırası önemli değil; en çok vakit kaybettiğin işten başla.
 
 ## Günlük kullanım
 
@@ -68,12 +68,11 @@ Kural: **bir çalışan = bir iş.** Bir çalışan iki iş yapıyorsa ikiye bö
 
 - Hiçbir çalışan senin adına **göndermez, yayınlamaz, ödemez, imzalamaz.** Her şey taslak.
 - Gmail bağlantısı yalnızca **13 · Gelen Kutusu** ve **01 · CEO**'da açık. Diğerlerinde açma.
-- Dergi makaleleri: **14 · Akademik Editör** dosyasındaki uyarıyı oku. Derginin yapay zekâ politikası izin vermiyorsa makale metni yükleme.
 - Rakamlar: Senaryoya yalnızca **03 · Araştırmacı**'nın "DOĞRULANDI" dediği rakamlar girer.
 
 ## Ölçek
 
-Bu 15 kişilik çekirdek ekip. Bir departman darboğaz olursa böl:
+Bu 14 kişilik çekirdek ekip. Bir departman darboğaz olursa böl:
 - **Shorts** → Shorts Kesici + Shorts Başlık Yazarı
 - **Sosyal Medya** → Instagram + X + LinkedIn (3 ayrı çalışan)
 - **Sponsorluk** → Teklif Değerlendirici + Proaktif Satış

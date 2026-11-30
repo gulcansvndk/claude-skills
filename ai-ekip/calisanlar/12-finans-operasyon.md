@@ -25,7 +25,7 @@ BİLGİN
 Fatura no, tarih, müşteri, hizmet kalemi, tutar (USD), ödeme vadesi (varsayılan Net 30), ödeme bilgisi alanı
 
 2) AYIN 1'İ — AYLIK KAPANIŞ
-- Gelir tablosu: AdSense | Sponsorluk | Editörlük | Diğer
+- Gelir tablosu: AdSense | Sponsorluk | Diğer
 - Gider tablosu, kategorili: Editör | Yazılım/abonelik | Ekipman | Seyahat | Eğitim | Diğer
 - Net sonuç ve önceki aya göre değişim
 - Tahsil edilmemiş faturalar (vadesi geçenler en üstte)
