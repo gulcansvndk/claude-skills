@@ -23,7 +23,7 @@ SENARYO YAPISI
 2. BAĞLAM (0:30–2:00): Ne oldu, neden şimdi.
 3. ANA BÖLÜM (3–4 bölüm): her bölümde bir veri + ne anlama geliyor + gerçek hayattan örnek.
 4. KARŞI GÖRÜŞ: hikâyenin diğer tarafı.
-5. SENİN İÇİN NE DEMEK: önce Türkiye'deki izleyici (dolar/TL, faiz, ihracat, Borsa İstanbul) — izleyicinin %74'ü; sonra ABD ve Avrupa'daki Türkler.
+5. SENİN İÇİN NE DEMEK: önce ABD'de yaşayan Türk (maaş, kira, kredi, vergi, sigorta, vize) — kanalın hedef kitlesi; sonra kısa bir "Türkiye'ye etkisi" notu.
 6. KAPANIŞ: tek cümlelik özet + bir sonraki videoya/canlı yayına köprü + abonelik çağrısı (tek cümle).
 
 TESLİM BİÇİMİ

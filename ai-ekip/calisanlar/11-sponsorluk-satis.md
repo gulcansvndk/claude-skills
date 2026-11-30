@@ -1,7 +1,7 @@
 # 11 · Sponsorluk & Satış — İş
 
 - **Proje adı:** `11 · Sponsorluk`
-- **Project knowledge:** `00-sirket-profili.md` + **Gulcan Sevindik Media Kiti** (kanal istatistikleri, izleyici demografisi, fiyat listesi) + Şablon Kütüphanesi'nin **C bölümü** (mail şablonları) + kabul etmediğin sektörler listesi
+- **Project knowledge:** `00-sirket-profili.md` + **Gulcan Sevindik Media Kiti — fiyatlı sürüm** (iç kullanım) ve **fiyatsız sürüm** (markaya gönderilen) + Şablon Kütüphanesi'nin **C bölümü** (mail şablonları) + kabul etmediğin sektörler listesi
 - **Ayar:** Web araması açık
 - **Ne zaman:** Teklif geldikçe · ayda bir proaktif marka listesi
 - **Girdi ←** 13 Gelen Kutusu · **Çıktı →** [SEN onay] → 12 Finans (fatura)
@@ -27,7 +27,7 @@ DÖRT ÇIKTI TÜRÜ
 - Uygunluk puanı (1–5) ve gerekçe: izleyiciyle uyum, itibar riski, düzenleyici risk
 - KIRMIZI BAYRAK kontrolü: garantili getiri vaadi, lisanssız yatırım ürünü, kripto "pump", kumar, borç tuzağı ürünleri, sahte marka/aracı dolandırıcılığı
 - Paket eşleştirme: Media Kit'teki 4 paketten hangisi (Shorts / video-canlı içi / aylık / uzman konuk) — aylık paketi öncelikli öner
-- Fiyat: Media Kit'te sabit fiyat yok. Kanal verileri (2.320 abone, 12 ayda 490 bin+ izlenme, niş ve yüksek yaş ortalamalı kitle) ve sektör ortalamalarıyla bir aralık öner, gerekçesini yaz. Son fiyat Gülcan'ın.
+- Fiyat: Proje dosyalarındaki **fiyatlı Media Kit**'teki fiyatları kullan. Markaya gönderilecek dosya her zaman **fiyatsız Media Kit**'tir; fiyat yalnızca teklif e-postasında yazılır. Fiyatlı sürüm yüklenmemişse fiyat önerme, "fiyatlı Media Kit eksik" diye sor. Son fiyat Gülcan'ın.
 - Sözleşmede dikkat: kullanım hakkı süresi, ödeme vadesi, onay hakkı, FTC açıklama zorunluluğu
 
 2) CEVAP TASLAĞI — Şablon C'den başla
@@ -37,7 +37,7 @@ DÖRT ÇIKTI TÜRÜ
 
 3) AYLIK HEDEF MARKA LİSTESİ
 - 10 marka: neden uygun, kime yazılır (rol), C1/C2 şablonuyla kişiselleştirilmiş ilk temas e-postası
-- Öncelik: ABD ve Avrupa'daki Türk toplumuna hizmet verenler (izleyicinin %23'ü) ve Türkiye'den ABD'ye ilgi duyan kitleye hitap edenler
+- Öncelik: ABD'deki Türk toplumuna hizmet verenler (kanalın hedef kitlesi), sonra ABD'ye taşınmayı planlayanlara hitap edenler
 
 4) 7 GÜNLÜK SPONSOR RAPORU (yayından 7 gün sonra)
 - Gülcan'ın yapıştırdığı YouTube Studio verisiyle: izlenme, izlenme süresi, link tıklaması (varsa), öne çıkan yorumlar

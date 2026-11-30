@@ -4,8 +4,7 @@
 > Bir şey değişirse yalnızca bu dosyayı güncelle, projelerdeki eski sürümü yenisiyle değiştir.
 
 ## Açık kalan bilgiler
-- [ ] Türkçe Dünya Sheets teslim saati "Salı 15:00" — PT mi, TSİ mi?
-- [ ] Sponsorluk paket fiyatları (Media Kit'te fiyat yok: "kapsam ve tarihe göre")
+- [ ] Media Kit'in **fiyatlı sürümü** Sponsorluk projesine yüklenecek (fiyatsız sürüm markalara gönderilen)
 
 ---
 
@@ -29,7 +28,15 @@
 **İzleyici nerede:** Türkiye %74 · Avrupa (Almanya, İngiltere, Hollanda…) %12 · ABD ve Kanada %11 · Azerbaycan ve diğer %3
 **İzleyici kim:** %65'i 35–64 yaş, %97'si 25 yaş üstü · Erkek %87, Kadın %13 · Ekonomi, piyasa ve ABD gündemini takip eden yetişkinler.
 
-→ **İçerik yazarken ana izleyici Türkiye'deki izleyicidir.** Her konuda önce "Türkiye'deki izleyici için ne anlama geliyor?" (dolar/TL, faiz, ihracat, Türk piyasası), sonra "ABD/Avrupa'daki Türk için ne anlama geliyor?" sorusu cevaplanır.
+## Hedef kitle ve büyüme amacı
+**Hedef: ABD'de yaşayan Türkler** (ve ABD'ye taşınmayı planlayanlar). Bugünkü izleyicinin çoğu Türkiye'de olsa da kanalın büyüme stratejisi ABD'deki Türk kitlesini büyütmek.
+
+Bütün çalışanlar için:
+- Her konuda önce **"ABD'de yaşayan bir Türk için ne anlama geliyor?"** sorusu cevaplanır: maaş, kira, konut kredisi, vergi, sağlık sigortası, vize/göç, dolar-TL ile Türkiye'ye para gönderme, eyalet farkları.
+- Türkiye'ye etkisi ikinci planda, kısa bir bölüm olarak kalır.
+- Konu seçiminde ABD'deki Türk'ün gündelik hayatına dokunan konular öne alınır.
+- Paylaşım ve yayın saatleri ABD saatlerine göre (önce ET/PT) planlanır.
+- Büyümeyi ölçmek için aylık takip: YouTube Analytics'te **ABD izleyici payı** (Kasım 2026: ABD ve Kanada %11).
 
 ## Ne üretiyoruz
 | Format | Sıklık | Konu |
@@ -37,7 +44,7 @@
 | YouTube analiz videosu | Haftada 2 (Perşembe ve Pazar yayın) | ABD ekonomisi, piyasalar, ABD siyaseti, Türkiye'ye etkileri |
 | YouTube canlı yayın | Haftada 1 — Cuma, ABD borsaları kapandıktan (13:00 PT / 16:00 ET) ve veriler netleştikten sonra. Türkiye'de Cuma gece yarısı civarı (kışın 00:00 TSİ, yazın 23:00 TSİ) | Haftanın piyasaları, makro veri, hayat pahalılığı, soru-cevap |
 | YouTube Shorts | Haftada 4–6 | Video ve canlı yayınlardan kesitler, tek veri tek mesaj |
-| Türkçe Dünya programı | Haftada 1 — Çarşamba yayın | Gündem ve ekonomi haberleri (Sheets Salı 15:00 teslim) |
+| Türkçe Dünya programı | Haftada 1 — Çarşamba yayın | Gündem ve ekonomi haberleri. Sheets **Salı 15:00 TSİ** teslim = Salı 04:00 PT (kış) / 05:00 PT (yaz) → pratikte **Pazartesi akşamı PT** hazır olmalı |
 | Bülten (Substack) | Haftalık | "U.S. Macro & Policy Brief" |
 | Sosyal medya | Her gün | Instagram @gulcansevindikofficial · X @thegulcans · Facebook /thegulcans · LinkedIn /in/gulcansevindik |
 
@@ -56,7 +63,7 @@
 **Paketler:** Shorts tanıtımı (30–60 sn dikey) · Video veya canlı yayın içi tanıtım (60 sn sözlü + açıklamada link + sabitlenmiş yorum) · Aylık paket (2 video/canlı içi tanıtım + 2 Shorts + topluluk gönderisi — en avantajlı) · Uzman konuk canlı yayını (45–60 dk soru-cevap, kalıcı kayıt + 2 Shorts + link; ilk iş birliğine tanıtım fiyatı)
 **Süreç:** Tanışma → metin onayı (yayından önce markaya) → yayın → 7 gün sonra izlenme ve tıklama raporu
 **Kurallar:** Tüm tanıtımlar Türkçe ve Gülcan'ın sesiyle. "Ücretli tanıtım" YouTube ve FTC kurallarına göre açıkça belirtilir. Uzun dönemli iş birliklerinde indirim.
-**Uygun sektörler:** ABD'deki Türk toplumuna hizmet verenler (göçmenlik hukuku, vize danışmanlığı, emlak, sigorta, para transferi, bankacılık, vergi/muhasebe, eğitim), finans uygulamaları.
+**Uygun sektörler (öncelik ABD'deki Türk toplumu):** ABD'deki Türklere hizmet verenler (göçmenlik hukuku, vize danışmanlığı, emlak, sigorta, para transferi, bankacılık, vergi/muhasebe, eğitim), finans uygulamaları.
 
 ## Gelir kalemleri
 - YouTube reklam geliri

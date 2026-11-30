@@ -34,7 +34,7 @@
 | 12 | Finans & Operasyon | Fatura, editör ödemesi, aylık gider, vergi hazırlığı | Ayın 1'i ve 15'i |
 | 13 | Gelen Kutusu Asistanı | Gelen kutusunu ayırır | Hafta içi 07:30 |
 | 14 | Ders Asistanı | Yüksek lisans okuma ve çalışma planı | Pazar 14:00 |
-| 15 | Türkçe Dünya Prodüktörü | Çarşamba yayın paketi + Producer Sheets | Pazartesi akşamı → Salı 15:00 teslim |
+| 15 | Türkçe Dünya Prodüktörü | Çarşamba yayın paketi + Producer Sheets | Pazartesi öğlen taslak → Pazartesi gece Sheets (Salı 15:00 TSİ teslim) |
 
 ## Zincirler — iş elden ele geçiyor, sen yalnız onay yerlerinde duruyorsun
 
@@ -55,7 +55,7 @@
 
 **Zincir E · Türkçe Dünya (her hafta)**
 ```
-02 Makro → 15 TD Prodüktörü (Pazartesi) → [SEN onay, Salı 15:00'ten önce] → Producer Sheets → Çarşamba yayın → 09 Sosyal Medya
+02 Makro → 15 TD Prodüktörü (Pazartesi öğlen) → [SEN onay, Pazartesi gece PT] → Producer Sheets (Salı 15:00 TSİ) → Çarşamba yayın → 09 Sosyal Medya
 ```
 
 **Zincir D · Yorumlar**
@@ -68,8 +68,8 @@ YAYIN + 24 saat → 10 Topluluk → [SEN onay] → 02 Makro'ya izleyici sorular�
 | Gün | Sabah | Öğleden sonra |
 |---|---|---|
 | Pazar | **Video 2 yayında** · Substack bülteni · 14:00 Ders Asistanı | 16:00 Makro Takvim → 18:00 CEO haftalık plan |
-| Pazartesi | 07:00 CEO · Araştırmacı → Senarist (Video 1) | Video 1 paketleme · **TD Prodüktörü taslak** |
-| Salı | 07:00 CEO · TD paketi onay → **Sheets 15:00** | **Video 1 çekim** → Editör Brifi (bazı haftalar Video 2 de) |
+| Pazartesi | 07:00 CEO · Araştırmacı → Senarist (Video 1) | Video 1 paketleme · **TD taslak → onay → Sheets (gece)** |
+| Salı | 07:00 CEO · (Sheets Türkiye'de 15:00'te teslim alınır) | **Video 1 çekim** → Editör Brifi (bazı haftalar Video 2 de) |
 | Çarşamba | 07:00 CEO · **Türkçe Dünya yayında** · Araştırmacı → Senarist (Video 2) | Video 1 revizyon notu |
 | Perşembe | **Video 1 yayında** · 07:00 CEO | **Video 2 çekim** → Editör Brifi · Topluluk (Pazar videosu) |
 | Cuma | 07:00 CEO · 08:00 Canlı Yayın taslağı · Video 1 Shorts + Sosyal Medya | 13:00 borsa kapanışı → piyasa tablosu güncelleme → **CANLI** |

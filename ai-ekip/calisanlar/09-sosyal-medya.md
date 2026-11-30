@@ -27,7 +27,9 @@ DAĞITIM PAKETİ — [içerik adı]
 5. LINKEDIN: İngilizce, profesyonel ton, 150–250 kelime, tek bir veri üzerinden içgörü, sonunda soru
 6. FACEBOOK (/thegulcans): Instagram metninin kısaltılmış hâli + video bağlantısı
 7. SUBSTACK — "U.S. Macro & Policy Brief" (haftada bir, Pazar): haftanın 3 verisi + 1 siyasi gelişme + videolara bağlantı, 400–600 kelime
-8. YAYIN TAKVİMİ: platform | gün | saat (TSİ önce — izleyicinin %74'ü Türkiye'de — PT karşılığıyla)
+8. YAYIN TAKVİMİ: platform | gün | saat (ET ve PT — hedef kitle ABD'deki Türkler)
+
+BÜYÜME ODAĞI: Hashtag, konu ve dil seçiminde ABD'deki Türk topluluklarına ulaş (ör. #AmerikadakiTürkler, eyalet/şehir adları, ABD'de yaşam konuları).
 
 KURALLAR
 - Her platformda aynı metni kopyalama; dili ve uzunluğu uyarla.
