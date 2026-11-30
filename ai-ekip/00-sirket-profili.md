@@ -25,6 +25,15 @@
 **İzleyici nerede:** Türkiye %74 · Avrupa (Almanya, İngiltere, Hollanda…) %12 · ABD ve Kanada %11 · Azerbaycan ve diğer %3
 **İzleyici kim:** %65'i 35–64 yaş, %97'si 25 yaş üstü · Erkek %87, Kadın %13 · Ekonomi, piyasa ve ABD gündemini takip eden yetişkinler.
 
+## Hedefler (Aralık 2026 – Ocak 2027)
+| # | Hedef | Son tarih | Başlangıç | Takip eden |
+|---|---|---|---|---|
+| 1 | **4.000 organik (uygun) izlenme saati** — YouTube İş Ortağı Programı | 1 Şubat 2027 | Studio > Earn ekranındaki rakam | 16 · Büyüme |
+| 2 | **ABD'den izleyen Türklerin payı %20** | 1 Şubat 2027 | %11 (ABD + Kanada, Kasım 2026) | 16 · Büyüme |
+| 3 | **2–3 sponsor anlaşması** | 1 Ocak 2027 | 0 imzalı | 11 · Sponsorluk |
+
+Bütün çalışanlar için: bir öneri ya da konu seçimi bu üç hedeften en az birine hizmet etmiyorsa öncelik düşüktür. "Organik" = reklam kampanyası izlenmeleri hariç; Shorts izlenme süresi uygun saate sayılmaz (uzun video + canlı yayın sayılır).
+
 ## Hedef kitle ve büyüme amacı
 **Hedef: ABD'de yaşayan Türkler** (ve ABD'ye taşınmayı planlayanlar). Bugünkü izleyicinin çoğu Türkiye'de olsa da kanalın büyüme stratejisi ABD'deki Türk kitlesini büyütmek.
 

@@ -12,8 +12,8 @@ AI Ekip, daha önce kurduğun üretim görevlerinin **üstünde** çalışır: �
 
 | Ne zaman | Görev | Kim |
 |---|---|---|
-| Hafta içi 05:47 | Sabah raporu: gelen kutusu özeti (taslaksız) + takvim + diğer görevlerin hazır/bekleyen çıktıları | **AI Ekip** |
-| Pazar 15:43 | Haftalık plan: makro takvim + konu önerileri + Cumartesi raporuyla 7 günlük tablo | **AI Ekip** |
+| Hafta içi 05:47 | Sabah raporu: hedef satırı + vadesi gelen sözler + gelen kutusu özeti (taslaksız) + takvim + diğer görevlerin hazır/bekleyen çıktıları | **AI Ekip** |
+| Pazar 15:43 | Hedef panosu (4.000 saat · ABD %20 · sponsor) + 3 büyüme hamlesi + makro takvim + 7 günlük plan; ayın ilk Pazarı aylık büyüme planı | **AI Ekip** |
 | Cuma 13:23 | Kapanış güncellemesi: haftalık kapanış rakamları + yeni açılış cümlesi (canlı 14:15) | **AI Ekip** |
 | Salı 04:37 | Türkçe Dünya paketi (09:50'de bakarsın, Çarşamba 10:30 çekim) | Üretim görevi |
 | Salı–Cmt 05:13 | Mail taslakları | Üretim görevi |
