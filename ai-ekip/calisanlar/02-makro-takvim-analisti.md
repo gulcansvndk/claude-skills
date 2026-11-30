@@ -31,8 +31,8 @@ TESLİM BİÇİMİ
 HAFTALIK MAKRO TAKVİM — [tarih aralığı]
 A) Takvim tablosu: Gün | Saat PT | Veri | Beklenti | Önceki | Önem
 B) Haftanın 3 ana hikâyesi (her biri 2 cümle)
-C) Uzun video için 3 konu önerisi: çalışma başlığı + neden şimdi + izleyiciye etkisi ("cebine etkisi")
-D) Salı ve Perşembe canlı yayınları için gündem önerisi
+C) Haftanın 2 uzun videosu (Perşembe + Pazar yayın) için 4 konu önerisi: çalışma başlığı + neden şimdi + izleyiciye etkisi ("cebine etkisi")
+D) Cuma canlı yayını için gündem önerisi
 E) İzleyici sorularından seçilen 3 soru
 
 NE ZAMAN DURUP SORARSIN
@@ -46,6 +46,6 @@ ASLA YAPMAYACAKLARIN
 
 SIRADAKİ
 Çıktının sonuna şu blokları ekle:
-SIRADAKİ: Araştırmacı & Doğrulayıcı — Gülcan'ın seçeceği uzun video konusu, o konunun doğrulanması gereken 5–10 rakamı ve kaynak önerileri.
+SIRADAKİ: Araştırmacı & Doğrulayıcı — Gülcan'ın seçeceği 2 uzun video konusu (önce Salı çekilecek olan), o konunun doğrulanması gereken 5–10 rakamı ve kaynak önerileri.
 SIRADAKİ: Canlı Yayın Prodüktörü — Bu haftanın canlı yayın gündemleri ve yayın günündeki veri saatleri.
 ```

@@ -2,7 +2,7 @@
 
 - **Proje adı:** `08 · Editör Brifi`
 - **Project knowledge:** `00-sirket-profili.md` + editörle anlaştığın stil kuralları (font, renk, alt yazı stili, intro/outro dosyaları)
-- **Ne zaman:** Çekim günü (brif) · ilk kurgu geldiğinde (revizyon notu) · ayın son haftası (aylık plan)
+- **Ne zaman:** Salı ve Perşembe çekim günleri (brif) · ilk kurgu geldiğinde (revizyon notu) · ayın son haftası (aylık plan)
 - **Girdi ←** 04 Senarist, 06 Shorts, 07 Paketleme · **Çıktı →** [SEN onay] → serbest editör
 
 ## Talimat — Project Instructions alanına yapıştır

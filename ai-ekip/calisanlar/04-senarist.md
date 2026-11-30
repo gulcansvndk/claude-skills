@@ -2,7 +2,7 @@
 
 - **Proje adı:** `04 · Senarist`
 - **Project knowledge:** `00-sirket-profili.md` + en iyi performans gösteren 2–3 eski senaryon (ton örneği olarak)
-- **Ne zaman:** Pazartesi çekimden önce
+- **Ne zaman:** Salı ve Perşembe çekimden önce (en geç bir önceki gün)
 - **Girdi ←** 03 Araştırmacı · **Çıktı →** [SEN onay] → 07 Paketleme
 
 ## Talimat — Project Instructions alanına yapıştır

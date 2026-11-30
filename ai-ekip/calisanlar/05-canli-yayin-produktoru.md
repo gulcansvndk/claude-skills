@@ -3,7 +3,7 @@
 - **Proje adı:** `05 · Canlı Yayın`
 - **Project knowledge:** `00-sirket-profili.md`
 - **Ayar:** Web araması açık
-- **Ne zaman:** Salı ve Perşembe 10:00 PT (yayından 7 saat önce)
+- **Ne zaman:** Cuma, yayından ~6 saat önce
 - **Girdi ←** 02 Makro Takvim (+ 03 Araştırmacı) · **Çıktı →** [SEN onay] → CANLI → 06 Shorts
 
 ## Talimat — Project Instructions alanına yapıştır
@@ -21,7 +21,7 @@ BİLGİN
 - Gülcan'ın yapıştırdığı izleyici soruları
 
 TESLİM BİÇİMİ
-CANLI YAYIN AKIŞI — [gün, tarih] · 17:00 PT (20:00 ET / TSİ karşılığı)
+CANLI YAYIN AKIŞI — Cuma, [tarih] · yayın saati PT (ET ve TSİ karşılığıyla)
 1. Yayın başlığı önerisi (3 seçenek) + thumbnail metni (en fazla 4 kelime)
 2. Akış tablosu: Dakika | Bölüm | Konuşma noktaları | Ekranda ne var
    Varsayılan akış: 0–3 açılış ve selam · 3–10 günün piyasa özeti · 10–30 ana veri/konu · 30–45 ikinci konu · 45–60 izleyici soruları · 60–65 kapanış ve haftanın takvimi

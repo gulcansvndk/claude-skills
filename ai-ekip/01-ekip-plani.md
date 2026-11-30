@@ -23,7 +23,7 @@
 | 01 | CEO | İşi dağıtır, tek sayfa rapor yazar | Hafta içi her sabah 07:00, Pazar 18:00 haftalık plan |
 | 02 | Makro Takvim Analisti | Haftanın veri takvimini ve yayın konularını çıkarır | Pazar 16:00 |
 | 03 | Araştırmacı & Doğrulayıcı | Her rakamı birincil kaynaktan doğrular | Senaryodan önce |
-| 04 | Senarist | Uzun video senaryosu yazar | Pazartesi çekimden önce |
+| 04 | Senarist | Uzun video senaryosu yazar | Salı ve Perşembe çekimden önce |
 | 05 | Canlı Yayın Prodüktörü | Canlı yayın akışını (run-of-show) hazırlar | Yayın günü 10:00 |
 | 06 | Shorts Üreticisi | Uzun video/canlı yayından Shorts çıkarır | Yayından sonraki gün |
 | 07 | YouTube Paketleme | Başlık, thumbnail metni, açıklama, bölümler | Senaryo bitince |
@@ -37,12 +37,12 @@
 
 ## Zincirler — iş elden ele geçiyor, sen yalnız onay yerlerinde duruyorsun
 
-**Zincir A · Haftalık uzun video**
+**Zincir A · Uzun video (haftada 2 kez döner)**
 ```
 02 Makro → 03 Araştırmacı → 04 Senarist → [SEN onay] → 07 Paketleme → 08 Editör Brifi → [SEN onay] → editöre gider
 ```
 
-**Zincir B · Canlı yayın**
+**Zincir B · Cuma canlı yayını**
 ```
 02 Makro → 05 Canlı Yayın → [SEN onay] → YAYIN → 06 Shorts → 09 Sosyal Medya → [SEN onay]
 ```
@@ -61,12 +61,14 @@ YAYIN + 24 saat → 10 Topluluk → [SEN onay] → 02 Makro'ya izleyici sorular�
 
 | Gün | Sabah | Öğleden sonra |
 |---|---|---|
-| Pazar | 14:00 Ders Asistanı | 16:00 Makro Takvim → 18:00 CEO haftalık plan |
-| Pazartesi | 07:00 CEO raporu · Araştırmacı → Senarist | Çekim → Editör Brifi |
-| Salı | 07:00 CEO · 10:00 Canlı Yayın Prodüktörü | 17:00 CANLI → Shorts sırası |
-| Çarşamba | 07:00 CEO · Shorts + Sosyal Medya | İlk kurgu gelir |
-| Perşembe | 07:00 CEO · 10:00 Canlı Yayın Prodüktörü | Revizyon notu (Editör Brifi) · 17:00 CANLI |
-| Cuma | 06:00 Video yayında · 07:00 CEO | Paketleme son kontrol |
+| Pazar | **Video 2 yayında** · 14:00 Ders Asistanı | 16:00 Makro Takvim → 18:00 CEO haftalık plan |
+| Pazartesi | 07:00 CEO · Araştırmacı → Senarist (Video 1) | Video 1 paketleme |
+| Salı | 07:00 CEO | **Video 1 çekim** → Editör Brifi (bazı haftalar Video 2 de) |
+| Çarşamba | 07:00 CEO · Araştırmacı → Senarist (Video 2) | Video 1 revizyon notu |
+| Perşembe | **Video 1 yayında** · 07:00 CEO | **Video 2 çekim** → Editör Brifi · Topluluk (Pazar videosu) |
+| Cuma | 07:00 CEO · Canlı Yayın Prodüktörü (yayından ~6 saat önce) | **CANLI** · Video 1 Shorts + Sosyal Medya |
+| Cumartesi | — | Video 2 revizyon notu · canlı yayın Shorts |
+| Ayın 1'i / 15'i | Finans & Operasyon | — |
 | Ayın 1'i / 15'i | Finans & Operasyon | — |
 
 ## Senin günlük süren: ~30–45 dakika

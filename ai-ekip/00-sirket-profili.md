@@ -3,12 +3,8 @@
 > Bu dosyayı **her projenin "Project knowledge" alanına** yükle. Bütün çalışanlar şirketi buradan tanır.
 > Bir şey değişirse yalnızca bu dosyayı güncelle, projelerdeki eski sürümü yenisiyle değiştir.
 
-## İlk kurulumda kontrol et (5 dk)
-Aşağıdaki varsayımları ben doldurdum. Yanlış olanları düzelt:
-- [ ] Kanal dili ve hedef izleyici
-- [ ] Canlı yayın günleri/saati
-- [ ] Editörle teslim takvimi
-- [ ] Sponsorluk fiyat aralığı
+## Açık kalan tek bilgi
+- [ ] Cuma canlı yayınının saati (PT) — öğrenince aşağıdaki tabloya yaz
 
 ---
 
@@ -20,8 +16,8 @@ Aşağıdaki varsayımları ben doldurdum. Yanlış olanları düzelt:
 ## Ne üretiyoruz
 | Format | Sıklık | Konu |
 |---|---|---|
-| YouTube uzun video | Haftada 1 | ABD ve küresel piyasalar, makro veri, ABD'de yaşam maliyeti |
-| YouTube canlı yayın | Haftada 2 (varsayılan: Salı ve Perşembe, 17:00 PT) | Haftanın makro verisi, piyasa hareketi, izleyici soruları |
+| YouTube uzun video | Haftada 2 (Perşembe ve Pazar yayın) | ABD ve küresel piyasalar, makro veri, ABD'de yaşam maliyeti |
+| YouTube canlı yayın | Haftada 1 — Cuma (şimdilik; ikinci yayın sürdürülebilir değil) | Haftanın makro verisi, piyasa hareketi, izleyici soruları |
 | YouTube Shorts | Haftada 4–6 | Uzun video ve canlı yayınlardan kesitler, tek veri tek mesaj |
 | Instagram / X / LinkedIn | Her gün | Shorts ve grafik tekrar kullanımı |
 
@@ -31,7 +27,11 @@ Aşağıdaki varsayımları ben doldurdum. Yanlış olanları düzelt:
 
 ## Prodüksiyon
 - **Editör:** 1 serbest (freelance) video editörü. Aylık iş akışı, haftalık teslimler.
-- **Varsayılan teslim döngüsü:** Çekim Pazartesi → editöre brif aynı gün → ilk kurgu Çarşamba → revizyon Perşembe → yayın Cuma 06:00 PT.
+- **Teslim döngüsü:**
+  - Video 1: Salı çekim → editöre brif aynı gün → **Perşembe yayın**
+  - Video 2: Perşembe çekim → editöre brif aynı gün → **Pazar yayın**
+  - Bazı haftalar iki video da Salı çekilir (Video 2 yine Pazar yayında).
+- **Sponsorluk fiyatları ve kanal istatistikleri:** "Gulcan Sevindik Media Kiti" (Sponsorluk projesine yüklenir).
 
 ## Gelir kalemleri
 - YouTube reklam geliri

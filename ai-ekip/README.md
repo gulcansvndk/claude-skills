@@ -17,7 +17,7 @@ SEN işi söylüyorsun → CEO işi dağıtıyor → ekipler işi yapıyor → s
 ## Kurulum — ilk gün ~60 dk
 
 ### 1 · Şirket profilini kontrol et (5 dk)
-`00-sirket-profili.md` dosyasının en üstündeki 4 maddeyi kontrol et (kanal dili, canlı yayın günleri, editör takvimi, sponsorluk fiyatları). Yanlışsa düzelt.
+Varsayımlar onaylandı. Tek eksik: Cuma canlı yayınının saati — `00-sirket-profili.md` içine yaz.
 
 ### 2 · Önce bu 5 çalışanı kur (30 dk)
 Hepsini birden kurma. İlk hafta çekirdek ekiple başla:
@@ -28,7 +28,7 @@ Hepsini birden kurma. İlk hafta çekirdek ekiple başla:
 | 2 | 02 · Makro Takvim | Haftanın içerik gündemi |
 | 3 | 03 · Araştırmacı | Rakam doğruluğu = kanalın itibarı |
 | 4 | 04 · Senarist | En çok vakit kazandıran |
-| 5 | 05 · Canlı Yayın | Haftada 2 kez lazım |
+| 5 | 05 · Canlı Yayın | Her Cuma lazım |
 
 **Her çalışan için:**
 1. claude.ai → **Projects → Create project**

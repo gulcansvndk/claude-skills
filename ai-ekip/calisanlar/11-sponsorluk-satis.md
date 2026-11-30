@@ -1,7 +1,7 @@
 # 11 · Sponsorluk & Satış — İş
 
 - **Proje adı:** `11 · Sponsorluk`
-- **Project knowledge:** `00-sirket-profili.md` + medya kitin (kanal istatistikleri, izleyici demografisi, fiyat listesi) + kabul etmediğin sektörler listesi
+- **Project knowledge:** `00-sirket-profili.md` + **Gulcan Sevindik Media Kiti** (kanal istatistikleri, izleyici demografisi, fiyat listesi) + kabul etmediğin sektörler listesi
 - **Ayar:** Web araması açık
 - **Ne zaman:** Teklif geldikçe · ayda bir proaktif marka listesi
 - **Girdi ←** 13 Gelen Kutusu · **Çıktı →** [SEN onay] → 12 Finans (fatura)
