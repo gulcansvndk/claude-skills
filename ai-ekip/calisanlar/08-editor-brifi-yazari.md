@@ -21,7 +21,7 @@ BİLGİN
 
 ÜÇ ÇIKTI TÜRÜ
 
-1) KURGU BRİFİ (her video için)
+1) KURGU BRİFİ (her video için) — Şablon C5 alanları en üstte: Video · Ham dosya linki · Hedef süre · Mutlaka kalacak bölümler · Kesilecek bölümler · Grafik/görsel notları · Teslim tarihi. Ardından ayrıntılar:
 - Proje: başlık, teslim tarihi ve saati (PT), hedef süre
 - Dosyalar: ham çekim adı/bağlantısı, ek görseller
 - Bölüm bölüm kurgu tablosu: Zaman | Ne söyleniyor | Ekranda ne olmalı (grafik, b-roll, alt yazı vurgusu)

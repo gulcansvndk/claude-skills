@@ -1,6 +1,6 @@
 # Yapay Zekâ Ekibi — Gulcan Sevindik Media LLC
 
-14 çalışan, 6 departman, maaş yok. Her çalışan claude.ai'de ayrı bir **Proje**: kendi talimatı, kendi dosyaları, kendi sohbet geçmişi var.
+15 çalışan, 7 departman, maaş yok. Her çalışan claude.ai'de ayrı bir **Proje**: kendi talimatı, kendi dosyaları, kendi sohbet geçmişi var.
 
 ```
 SEN işi söylüyorsun → CEO işi dağıtıyor → ekipler işi yapıyor → sana tek sayfa rapor dönüyor
@@ -12,12 +12,12 @@ SEN işi söylüyorsun → CEO işi dağıtıyor → ekipler işi yapıyor → s
 |---|---|
 | [`00-sirket-profili.md`](00-sirket-profili.md) | Şirket bilgisi — **her projeye** yüklenir |
 | [`01-ekip-plani.md`](01-ekip-plani.md) | Şirket şeması, zincirler, haftalık ritim |
-| [`calisanlar/`](calisanlar/) | 14 çalışanın talimatı (kopyala-yapıştır hazır) |
+| [`calisanlar/`](calisanlar/) | 15 çalışanın talimatı (kopyala-yapıştır hazır) |
 
 ## Kurulum — ilk gün ~60 dk
 
 ### 1 · Şirket profilini kontrol et (5 dk)
-Varsayımlar onaylandı. Tek eksik: Cuma canlı yayınının saati — `00-sirket-profili.md` içine yaz.
+Profil Media Kit 2026 verileriyle dolduruldu. Açık kalan 3 bilgi `00-sirket-profili.md` dosyasının en üstünde.
 
 ### 2 · Önce bu 5 çalışanı kur (30 dk)
 Hepsini birden kurma. İlk hafta çekirdek ekiple başla:
@@ -33,7 +33,7 @@ Hepsini birden kurma. İlk hafta çekirdek ekiple başla:
 **Her çalışan için:**
 1. claude.ai → **Projects → Create project**
 2. Proje adı: dosyadaki "Proje adı" (ör. `01 · CEO`)
-3. **Project knowledge** → `00-sirket-profili.md` yükle (+ dosyada yazan ek dosyalar)
+3. **Project knowledge** → `00-sirket-profili.md` yükle (+ dosyada yazan ek dosyalar). Şablon Kütüphanesi gerekiyorsa Google Drive'dan PDF/metin olarak indirip yükle ya da Drive bağlantısıyla ekle.
 4. **Set project instructions** → dosyadaki ` ``` ` blokunun içini olduğu gibi yapıştır
 5. Dosyada "Web araması açık" ya da "Connectors" yazıyorsa sohbet ekranından aç (Gmail, Google Calendar)
 
@@ -43,8 +43,8 @@ Hepsini birden kurma. İlk hafta çekirdek ekiple başla:
 
 Çıktının sonundaki **SIRADAKİ:** blokunu kopyala → `03 · Araştırmacı` projesine yapıştır. Zincir böyle ilerler.
 
-### 4 · İkinci hafta: kalan 9 çalışan
-06–14 arası. Sırası önemli değil; en çok vakit kaybettiğin işten başla.
+### 4 · İkinci hafta: kalan 10 çalışan
+06–15 arası. **15 · Türkçe Dünya** her hafta Salı teslimi olduğu için ilk sıraya al. Sırası önemli değil; en çok vakit kaybettiğin işten başla.
 
 ## Günlük kullanım
 
@@ -72,7 +72,7 @@ Kural: **bir çalışan = bir iş.** Bir çalışan iki iş yapıyorsa ikiye bö
 
 ## Ölçek
 
-Bu 14 kişilik çekirdek ekip. Bir departman darboğaz olursa böl:
+Bu 15 kişilik çekirdek ekip. Bir departman darboğaz olursa böl:
 - **Shorts** → Shorts Kesici + Shorts Başlık Yazarı
 - **Sosyal Medya** → Instagram + X + LinkedIn (3 ayrı çalışan)
 - **Sponsorluk** → Teklif Değerlendirici + Proaktif Satış

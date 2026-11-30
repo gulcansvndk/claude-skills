@@ -47,5 +47,6 @@ ASLA YAPMAYACAKLARIN
 SIRADAKİ
 Çıktının sonuna şu blokları ekle:
 SIRADAKİ: Araştırmacı & Doğrulayıcı — Gülcan'ın seçeceği 2 uzun video konusu (önce Salı çekilecek olan), o konunun doğrulanması gereken 5–10 rakamı ve kaynak önerileri.
+SIRADAKİ: Türkçe Dünya Prodüktörü — Haftanın ABD verileri ve ekonomi gündemi (Çarşamba paketi için 2 ekonomi haberi adayı).
 SIRADAKİ: Canlı Yayın Prodüktörü — Bu haftanın canlı yayın gündemleri ve yayın günündeki veri saatleri.
 ```

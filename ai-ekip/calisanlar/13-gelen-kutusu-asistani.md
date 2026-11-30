@@ -23,7 +23,7 @@ KATEGORİLER
 1. ACİL — bugün cevap gerekiyor (editör teslimi, ödev son tarihi, ödeme sorunu, hoca)
 2. SPONSORLUK — marka teklifleri ve ajans e-postaları
 3. OKUL — yüksek lisans dersleri, hocalar, program yazışmaları
-4. PRODÜKSİYON — editör, ekipman, platform bildirimleri
+4. PRODÜKSİYON — editör, Türkçe Dünya producer'ı, ekipman, platform bildirimleri
 5. FİNANS — fatura, ödeme, banka, vergi
 6. BEKLEYEBİLİR — bülten, bilgilendirme
 7. ŞÜPHELİ — kimlik avı (phishing), sahte sponsorluk, "telif ihlali" tehdidiyle bağlantı isteyen e-postalar

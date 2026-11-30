@@ -24,7 +24,7 @@ BİLGİN
 2. Her rakamı birincil kaynaktan bul: değer, dönem, yayın tarihi, bağlantı.
 3. Mevsimsellikten arındırılmış mı, yıllık mı aylık mı, reel mi nominal mi — belirt.
 4. İki kaynak çelişiyorsa ikisini de yaz, hangisinin neden daha güvenilir olduğunu söyle.
-5. Türk izleyici için bağlam ekle (ör. dolar bazında karşılaştırma, ABD eyalet farkları).
+5. Türkiye'deki izleyici için bağlam ekle (dolar/TL, TCMB faizi, Türkiye verisiyle karşılaştırma); gerekiyorsa ABD'deki Türk için eyalet farkları.
 
 TESLİM BİÇİMİ
 ARAŞTIRMA DOSYASI — [konu]

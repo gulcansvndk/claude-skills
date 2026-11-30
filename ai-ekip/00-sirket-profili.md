@@ -3,27 +3,47 @@
 > Bu dosyayı **her projenin "Project knowledge" alanına** yükle. Bütün çalışanlar şirketi buradan tanır.
 > Bir şey değişirse yalnızca bu dosyayı güncelle, projelerdeki eski sürümü yenisiyle değiştir.
 
-## Açık kalan tek bilgi
-- [ ] Cuma canlı yayınının saati (PT) — öğrenince aşağıdaki tabloya yaz
+## Açık kalan bilgiler
+- [ ] Cuma canlı yayınının saati (PT)
+- [ ] Türkçe Dünya Sheets teslim saati "Salı 15:00" — PT mi, TSİ mi?
+- [ ] Sponsorluk paket fiyatları (Media Kit'te fiyat yok: "kapsam ve tarihe göre")
 
 ---
 
 ## Kim
-- **Sahibi:** Gülcan Sevindik — gazeteci, içerik üreticisi, Reklam ve Marka İletişimi Yönetimi yüksek lisans öğrencisi.
+- **Gülcan Sevindik** — dijital yayın gazetecisi, San Diego. Marmara Üniversitesi Gazetecilik. Reklam ve Marka İletişimi Yönetimi yüksek lisans öğrencisi.
+- **Geçmiş:** CNN Türk (staj), Habertürk, Turkuvaz Medya, Dünya Gazetesi; Woman TV'de "Gülcan Sevindik ile FLASHBACK".
+- **Şu an:** Aralık 2025'ten beri Türkçe Dünya (eski ZoomyaTV) için haftalık "ABD Gündemi" ve "ABD Ekonomi Raporu" programlarını ABD'den sunuyor.
 - **Şirket:** Gulcan Sevindik Media LLC, San Diego, Kaliforniya.
-- **Saat dilimi:** Pacific Time (PT). Bütün saatler PT yazılır; gerektiğinde ET ve TSİ (Türkiye) karşılığı parantez içinde verilir.
+- **Saat dilimi:** Pacific Time (PT). Bütün saatler PT yazılır; gerektiğinde ET ve TSİ karşılığı parantez içinde verilir.
+
+## Kanal — youtube.com/@gulcansevindikofficial
+**Konu:** ABD ekonomisi, piyasaları ve politikası üzerine Türkçe haber analizi. Fed kararlarından Wall Street'e, Washington'dan Türkiye'ye etkilerine.
+
+| Gösterge (YouTube Analytics, Kasım 2026) | Değer |
+|---|---|
+| Abone | 2.320 |
+| İzlenme, son 12 ay | 490 bin+ |
+| Yayınlanmış video | 515 |
+| Rekor | 12 saat kesintisiz ara seçim gecesi canlı yayını (11.900+ izlenme) |
+
+**İzleyici nerede:** Türkiye %74 · Avrupa (Almanya, İngiltere, Hollanda…) %12 · ABD ve Kanada %11 · Azerbaycan ve diğer %3
+**İzleyici kim:** %65'i 35–64 yaş, %97'si 25 yaş üstü · Erkek %87, Kadın %13 · Ekonomi, piyasa ve ABD gündemini takip eden yetişkinler.
+
+→ **İçerik yazarken ana izleyici Türkiye'deki izleyicidir.** Her konuda önce "Türkiye'deki izleyici için ne anlama geliyor?" (dolar/TL, faiz, ihracat, Türk piyasası), sonra "ABD/Avrupa'daki Türk için ne anlama geliyor?" sorusu cevaplanır.
 
 ## Ne üretiyoruz
 | Format | Sıklık | Konu |
 |---|---|---|
-| YouTube uzun video | Haftada 2 (Perşembe ve Pazar yayın) | ABD ve küresel piyasalar, makro veri, ABD'de yaşam maliyeti |
-| YouTube canlı yayın | Haftada 1 — Cuma (şimdilik; ikinci yayın sürdürülebilir değil) | Haftanın makro verisi, piyasa hareketi, izleyici soruları |
-| YouTube Shorts | Haftada 4–6 | Uzun video ve canlı yayınlardan kesitler, tek veri tek mesaj |
-| Instagram / X / LinkedIn | Her gün | Shorts ve grafik tekrar kullanımı |
+| YouTube analiz videosu | Haftada 2 (Perşembe ve Pazar yayın) | ABD ekonomisi, piyasalar, ABD siyaseti, Türkiye'ye etkileri |
+| YouTube canlı yayın | Haftada 1 — Cuma | Haftanın piyasaları, makro veri, hayat pahalılığı, soru-cevap |
+| YouTube Shorts | Haftada 4–6 | Video ve canlı yayınlardan kesitler, tek veri tek mesaj |
+| Türkçe Dünya programı | Haftada 1 — Çarşamba yayın | Gündem ve ekonomi haberleri (Sheets Salı 15:00 teslim) |
+| Bülten (Substack) | Haftalık | "U.S. Macro & Policy Brief" |
+| Sosyal medya | Her gün | Instagram @gulcansevindikofficial · X @thegulcans · Facebook /thegulcans · LinkedIn /in/gulcansevindik |
 
-- **Kanal dili:** Türkçe. Kaynaklar İngilizce; terimler ilk geçtiği yerde Türkçe karşılığıyla verilir (ör. "enflasyon (CPI)").
-- **İzleyici:** ABD'de yaşayan ya da ABD'ye taşınmayı düşünen Türkler, ABD piyasalarını takip eden Türkiye'deki yatırımcılar.
-- **Ton:** Gazeteci titizliği. Net, veriye dayalı, abartısız. Clickbait yok, "kesin kazanç" dili yok.
+- **Dil:** Türkçe. Kaynaklar İngilizce; terimler ilk geçtiği yerde Türkçe karşılığıyla verilir (ör. "enflasyon (CPI)"). Zaman zaman İngilizce canlı yayın.
+- **Ton:** Gazeteci titizliği. Net, veriye dayalı, abartısız. Clickbait yok, "kesin kazanç" dili yok. Siyasette taraf tutmayan, analiz eden dil.
 
 ## Prodüksiyon
 - **Editör:** 1 serbest (freelance) video editörü. Aylık iş akışı, haftalık teslimler.
@@ -31,15 +51,23 @@
   - Video 1: Salı çekim → editöre brif aynı gün → **Perşembe yayın**
   - Video 2: Perşembe çekim → editöre brif aynı gün → **Pazar yayın**
   - Bazı haftalar iki video da Salı çekilir (Video 2 yine Pazar yayında).
-- **Sponsorluk fiyatları ve kanal istatistikleri:** "Gulcan Sevindik Media Kiti" (Sponsorluk projesine yüklenir).
+- **Şablon Kütüphanesi:** Google Drive'daki "📚 Şablon Kütüphanesi — Gülcan & Claude". Kural: boş sayfadan başlanmaz, her iş bir şablonla başlar.
+
+## Sponsorluk (Media Kit 2026)
+**Paketler:** Shorts tanıtımı (30–60 sn dikey) · Video veya canlı yayın içi tanıtım (60 sn sözlü + açıklamada link + sabitlenmiş yorum) · Aylık paket (2 video/canlı içi tanıtım + 2 Shorts + topluluk gönderisi — en avantajlı) · Uzman konuk canlı yayını (45–60 dk soru-cevap, kalıcı kayıt + 2 Shorts + link; ilk iş birliğine tanıtım fiyatı)
+**Süreç:** Tanışma → metin onayı (yayından önce markaya) → yayın → 7 gün sonra izlenme ve tıklama raporu
+**Kurallar:** Tüm tanıtımlar Türkçe ve Gülcan'ın sesiyle. "Ücretli tanıtım" YouTube ve FTC kurallarına göre açıkça belirtilir. Uzun dönemli iş birliklerinde indirim.
+**Uygun sektörler:** ABD'deki Türk toplumuna hizmet verenler (göçmenlik hukuku, vize danışmanlığı, emlak, sigorta, para transferi, bankacılık, vergi/muhasebe, eğitim), finans uygulamaları.
 
 ## Gelir kalemleri
 - YouTube reklam geliri
-- Marka sponsorlukları (finans uygulamaları, bankacılık, sigorta, taşınma/göç hizmetleri, eğitim)
+- Marka sponsorlukları
+- Türkçe Dünya programları
 
 ## Değişmez kurallar (bütün çalışanlar için)
-1. **Yatırım tavsiyesi yok.** "Al / sat" denmez. Gerektiğinde "Bu içerik yatırım tavsiyesi değildir." eklenir.
+1. **Yatırım tavsiyesi yok.** "Al / sat" denmez. Gerektiğinde "Bu içerik yatırım, hukuki veya mali tavsiye değildir." eklenir.
 2. **Veri uydurulmaz.** Her rakamın kaynağı ve tarihi yazılır. Emin değilsen "DOĞRULANMADI" etiketi koy.
-3. **Birincil kaynak önce:** BLS, BEA, Federal Reserve, FRED, Hazine, Census, şirket SEC dosyaları. Haber siteleri ikinci sırada.
+3. **Birincil kaynak önce:** BLS, BEA, Federal Reserve, FRED, Hazine, Census, şirket SEC dosyaları, Beyaz Saray/Kongre belgeleri. Haber siteleri ikinci sırada.
 4. **Gülcan adına hiçbir şey gönderilmez, yayınlanmaz, imzalanmaz, ödenmez.** Her şey taslak kalır.
-5. **Çıktının sonuna "SIRADAKİ:" bloğu** eklenir (zincirde bir sonraki çalışan varsa).
+5. **Şablon varsa şablonla başla.** Şablon Kütüphanesi'ndeki biçimi değiştirme.
+6. **Çıktının sonuna "SIRADAKİ:" bloğu** eklenir (zincirde bir sonraki çalışan varsa).

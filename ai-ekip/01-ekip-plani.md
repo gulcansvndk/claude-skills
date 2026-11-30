@@ -1,4 +1,4 @@
-# Ekip Planı — 14 kişi, 6 departman
+# Ekip Planı — 15 kişi, 7 departman
 
 > Tek sayfa. Ekibin kim olduğu, işin kimden kime geçtiği ve haftanın ritmi.
 
@@ -9,9 +9,9 @@
                                   │
                          01 · CEO — işi dağıtır, sabah raporu yazar
                                   │
- ┌──────────────┬────────────────┼────────────────┬───────────────┬──────────────┐
- İÇERİK (5)     VİDEO (2)        DAĞITIM (2)      İŞ (2)          ASİSTAN (1)    OKUL (1)
- 02 Makro       07 Paketleme     09 Sosyal Medya  11 Sponsorluk   13 Gelen Kutusu 14 Ders Asistanı
+ ┌──────────────┬────────────────┼────────────────┬───────────────┬──────────────┬───────────────┐
+ İÇERİK (5)     VİDEO (2)        DAĞITIM (2)      İŞ (2)          ASİSTAN (1)    OKUL (1)        TÜRKÇE DÜNYA (1)
+ 02 Makro       07 Paketleme     09 Sosyal Medya  11 Sponsorluk   13 Gelen Kutusu 14 Ders Asistanı 15 TD Prodüktörü
  03 Araştırmacı 08 Editör Brifi  10 Topluluk      12 Finans & Op.
  04 Senarist
  05 Canlı Yayın
@@ -24,16 +24,17 @@
 | 02 | Makro Takvim Analisti | Haftanın veri takvimini ve yayın konularını çıkarır | Pazar 16:00 |
 | 03 | Araştırmacı & Doğrulayıcı | Her rakamı birincil kaynaktan doğrular | Senaryodan önce |
 | 04 | Senarist | Uzun video senaryosu yazar | Salı ve Perşembe çekimden önce |
-| 05 | Canlı Yayın Prodüktörü | Canlı yayın akışını (run-of-show) hazırlar | Yayın günü 10:00 |
+| 05 | Canlı Yayın Prodüktörü | Cuma yayın akışı + yayın sonrası paketi | Cuma, yayından ~6 saat önce |
 | 06 | Shorts Üreticisi | Uzun video/canlı yayından Shorts çıkarır | Yayından sonraki gün |
 | 07 | YouTube Paketleme | Başlık, thumbnail metni, açıklama, bölümler | Senaryo bitince |
 | 08 | Editör Brifi Yazarı | Serbest editöre brif ve revizyon notu yazar | Çekim günü + revizyon günü |
-| 09 | Sosyal Medya | İçeriği IG / X / LinkedIn'e uyarlar | Yayın günü |
+| 09 | Sosyal Medya | İçeriği IG / X / FB / LinkedIn / Substack'e uyarlar | Yayın günü · Substack Pazar |
 | 10 | Topluluk Yöneticisi | Yorumları ayırır, cevap taslağı yazar | Yayından 24 saat sonra |
 | 11 | Sponsorluk & Satış | Marka tekliflerini değerlendirir, teklif yazar | Teklif geldikçe |
 | 12 | Finans & Operasyon | Fatura, editör ödemesi, aylık gider, vergi hazırlığı | Ayın 1'i ve 15'i |
 | 13 | Gelen Kutusu Asistanı | Gelen kutusunu ayırır | Hafta içi 07:30 |
 | 14 | Ders Asistanı | Yüksek lisans okuma ve çalışma planı | Pazar 14:00 |
+| 15 | Türkçe Dünya Prodüktörü | Çarşamba yayın paketi + Producer Sheets | Pazartesi akşamı → Salı 15:00 teslim |
 
 ## Zincirler — iş elden ele geçiyor, sen yalnız onay yerlerinde duruyorsun
 
@@ -52,6 +53,11 @@
 13 Gelen Kutusu → 11 Sponsorluk → [SEN onay] → 12 Finans (fatura)
 ```
 
+**Zincir E · Türkçe Dünya (her hafta)**
+```
+02 Makro → 15 TD Prodüktörü (Pazartesi) → [SEN onay, Salı 15:00'ten önce] → Producer Sheets → Çarşamba yayın → 09 Sosyal Medya
+```
+
 **Zincir D · Yorumlar**
 ```
 YAYIN + 24 saat → 10 Topluluk → [SEN onay] → 02 Makro'ya izleyici soruları gider (sonraki yayının konusu)
@@ -61,10 +67,10 @@ YAYIN + 24 saat → 10 Topluluk → [SEN onay] → 02 Makro'ya izleyici sorular�
 
 | Gün | Sabah | Öğleden sonra |
 |---|---|---|
-| Pazar | **Video 2 yayında** · 14:00 Ders Asistanı | 16:00 Makro Takvim → 18:00 CEO haftalık plan |
-| Pazartesi | 07:00 CEO · Araştırmacı → Senarist (Video 1) | Video 1 paketleme |
-| Salı | 07:00 CEO | **Video 1 çekim** → Editör Brifi (bazı haftalar Video 2 de) |
-| Çarşamba | 07:00 CEO · Araştırmacı → Senarist (Video 2) | Video 1 revizyon notu |
+| Pazar | **Video 2 yayında** · Substack bülteni · 14:00 Ders Asistanı | 16:00 Makro Takvim → 18:00 CEO haftalık plan |
+| Pazartesi | 07:00 CEO · Araştırmacı → Senarist (Video 1) | Video 1 paketleme · **TD Prodüktörü taslak** |
+| Salı | 07:00 CEO · TD paketi onay → **Sheets 15:00** | **Video 1 çekim** → Editör Brifi (bazı haftalar Video 2 de) |
+| Çarşamba | 07:00 CEO · **Türkçe Dünya yayında** · Araştırmacı → Senarist (Video 2) | Video 1 revizyon notu |
 | Perşembe | **Video 1 yayında** · 07:00 CEO | **Video 2 çekim** → Editör Brifi · Topluluk (Pazar videosu) |
 | Cuma | 07:00 CEO · Canlı Yayın Prodüktörü (yayından ~6 saat önce) | **CANLI** · Video 1 Shorts + Sosyal Medya |
 | Cumartesi | — | Video 2 revizyon notu · canlı yayın Shorts |

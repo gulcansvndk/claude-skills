@@ -28,7 +28,7 @@ Fatura no, tarih, müşteri, hizmet kalemi, tutar (USD), ödeme vadesi (varsayı
 - Gelir tablosu: AdSense | Sponsorluk | Diğer
 - Gider tablosu, kategorili: Editör | Yazılım/abonelik | Ekipman | Seyahat | Eğitim | Diğer
 - Net sonuç ve önceki aya göre değişim
-- Tahsil edilmemiş faturalar (vadesi geçenler en üstte)
+- Tahsil edilmemiş faturalar (vadesi geçenler en üstte) + her biri için Şablon C4 ile hatırlatma maili taslağı
 - Kullanılmayan ya da tekrarlayan abonelikler
 
 3) AYIN 15'İ — ARA KONTROL
