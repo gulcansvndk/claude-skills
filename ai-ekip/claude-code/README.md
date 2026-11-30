@@ -3,18 +3,26 @@
 claude.ai Projeleri sürümüyle **aynı talimatları** kullanır (`ai-ekip/calisanlar/`). Fark: kopyala-yapıştır yok. CEO (Claude Code) çalışanları alt ajan olarak sırayla çalıştırır, çıktıları birbirine aktarır, onay noktalarında durur ve raporu Google Drive'a bırakır.
 
 ## Nerede okursun
-**Google Drive → "AI Ekip Çıktıları"** klasörü. Her çalışma bir doküman: `YYYY-MM-DD · <Mod>`. En üstte tek sayfa rapor, altında her çalışanın tam çıktısı. Telefondan okunur.
+**Google Drive → "🤖 Claude Çalışma Masası"** klasörü (diğer otomatik görevlerinle aynı yer). Her çalışma bir doküman: `YYYY-MM-DD · <Mod>`. En üstte tek sayfa rapor, altında her çalışanın tam çıktısı. Telefondan okunur.
 
 Zamanlanmış her çalışma bitince telefonuna bildirim gelir.
 
 ## Otomatik takvim (Pacific saati)
-| Ne zaman | Mod | Ne yapar |
+AI Ekip, daha önce kurduğun üretim görevlerinin **üstünde** çalışır: üretimi onlar yapar, ekip planlar, kontrol eder ve raporlar.
+
+| Ne zaman | Görev | Kim |
 |---|---|---|
-| Hafta içi 05:47 | `sabah` | Gelen kutusu + takvim + açık onaylar → sabah raporu (sponsor teklifi varsa değerlendirme + Gmail taslağı) |
-| Pazar 15:43 | `haftalik` | Makro takvim + 4 video konusu + haftalık plan → 2 konu seçmeni ister |
-| Pazartesi 10:47 | `turkce-dunya` | Çarşamba paketi + Sheets tablosu → Pazartesi gece onaylayıp gönderirsin |
-| Cuma 09:13 | `canli-taslak` | Canlı yayın akışı (geçici piyasa tablosu) |
-| Cuma 13:23 | `canli-kapanis` | Kapanış rakamlarıyla tablo + yeni açılış cümlesi |
+| Hafta içi 05:47 | Sabah raporu: gelen kutusu özeti (taslaksız) + takvim + diğer görevlerin hazır/bekleyen çıktıları | **AI Ekip** |
+| Pazar 15:43 | Haftalık plan: makro takvim + konu önerileri + Cumartesi raporuyla 7 günlük tablo | **AI Ekip** |
+| Cuma 13:23 | Kapanış güncellemesi: haftalık kapanış rakamları + yeni açılış cümlesi (canlı 14:15) | **AI Ekip** |
+| Salı 04:37 | Türkçe Dünya paketi (09:50'de bakarsın, Çarşamba 10:30 çekim) | Üretim görevi |
+| Salı–Cmt 05:13 | Mail taslakları | Üretim görevi |
+| Çarşamba 04:43 | Video 2 script + Cuma canlı araştırması | Üretim görevi |
+| Perşembe 04:41 | Cuma canlı script + görseller + Video 1 yayın paketi | Üretim görevi |
+| Cuma 05:52 | Canlı öncesi veri güncellemesi | Üretim görevi |
+| Cumartesi 05:07 | Video 1 script + sponsor + haftalık rapor | Üretim görevi |
+
+Durdurulan (üretim görevleriyle çakıştığı için): AI Ekip · Türkçe Dünya Paketi, AI Ekip · Cuma Canlı Taslak.
 
 ## ⚠️ Tek seferlik ayar: bağlantılar
 Zamanlanmış görevler şu an Gmail, Google Takvim ve Google Drive bağlantısı **olmadan** kurulu. Bağlantı yokken de çalışırlar ama raporu Drive'a yazamazlar; çıktı yalnızca o oturumda ve bildirimde görünür. Sabah raporu da gelen kutusunu okuyamaz.

@@ -39,10 +39,10 @@ Bütün çalışanlar için:
 | Format | Sıklık | Konu |
 |---|---|---|
 | YouTube analiz videosu | Haftada 2 (Perşembe ve Pazar yayın) | ABD ekonomisi, piyasalar, ABD siyaseti, Türkiye'ye etkileri |
-| YouTube canlı yayın | Haftada 1 — Cuma, ABD borsaları kapandıktan (13:00 PT / 16:00 ET) ve veriler netleştikten sonra. Türkiye'de Cuma gece yarısı civarı (kışın 00:00 TSİ, yazın 23:00 TSİ) | Haftanın piyasaları, makro veri, hayat pahalılığı, soru-cevap |
+| YouTube canlı yayın | Haftada 1 — Cuma **14:15 PT**, ABD borsaları kapandıktan (13:00 PT / 16:00 ET) ve veriler netleştikten sonra. Türkiye'de Cuma gece yarısı civarı (kışın 00:00 TSİ, yazın 23:00 TSİ) | Haftanın piyasaları, makro veri, hayat pahalılığı, soru-cevap |
 | YouTube Shorts | Haftada 4–6 | Video ve canlı yayınlardan kesitler, tek veri tek mesaj |
-| Türkçe Dünya programı | Haftada 1 — Çarşamba yayın | Gündem ve ekonomi haberleri. Sheets **Salı 15:00 TSİ** teslim = Salı 04:00 PT (kış) / 05:00 PT (yaz) → pratikte **Pazartesi akşamı PT** hazır olmalı |
-| Bülten (Substack) | Haftalık | "U.S. Macro & Policy Brief" |
+| Türkçe Dünya programı | Haftada 1 — Çarşamba yayın | Gündem ve ekonomi haberleri. Paket **Salı sabahı** hazırlanır (Gülcan 09:50 PT'de bakar), çekim **Çarşamba 10:30 PT**. Biçim: producer'ın "ÜLKE HAZIRLIK FORMU" |
+| Bülten (Substack) | İki haftada bir | "U.S. Macro & Policy Brief" |
 | Sosyal medya | Her gün | Instagram @gulcansevindikofficial · X @thegulcans · Facebook /thegulcans · LinkedIn /in/gulcansevindik |
 
 - **Dil:** Türkçe. Kaynaklar İngilizce; terimler ilk geçtiği yerde Türkçe karşılığıyla verilir (ör. "enflasyon (CPI)"). Zaman zaman İngilizce canlı yayın.
@@ -51,7 +51,7 @@ Bütün çalışanlar için:
 ## Prodüksiyon
 - **Editör:** 1 serbest (freelance) video editörü. Aylık iş akışı, haftalık teslimler.
 - **Teslim döngüsü:**
-  - Video 1: Salı çekim → editöre brif aynı gün → **Perşembe yayın**
+  - Video 1: Salı çekim → editöre brif aynı gün → **Perşembe 15:30 PT yayın**
   - Video 2: Perşembe çekim → editöre brif aynı gün → **Pazar yayın**
   - Bazı haftalar iki video da Salı çekilir (Video 2 yine Pazar yayında).
 - **Şablon Kütüphanesi:** Google Drive'daki "📚 Şablon Kütüphanesi — Gülcan & Claude". Kural: boş sayfadan başlanmaz, her iş bir şablonla başlar.
