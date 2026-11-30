@@ -13,6 +13,7 @@ SEN işi söylüyorsun → CEO işi dağıtıyor → ekipler işi yapıyor → s
 | [`00-sirket-profili.md`](00-sirket-profili.md) | Şirket bilgisi — **her projeye** yüklenir |
 | [`01-ekip-plani.md`](01-ekip-plani.md) | Şirket şeması, zincirler, haftalık ritim |
 | [`calisanlar/`](calisanlar/) | 15 çalışanın talimatı (kopyala-yapıştır hazır) |
+| [`claude-code/`](claude-code/) | **Otomatik sürüm**: zamanlanmış çalışmalar, `/ekip` komutu, Drive raporları |
 
 ## Kurulum — ilk gün ~60 dk
 
