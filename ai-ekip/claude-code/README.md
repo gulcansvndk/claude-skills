@@ -42,4 +42,4 @@ Zamanlanmış bir çalışmanın oturumunu açıp aynı yerde `onay ...` yazarak
 - Talimatı değiştirmek istersen yalnızca `ai-ekip/calisanlar/` içindeki dosyayı değiştir; iki sürüm de oradan okur.
 
 ## Not: dal (branch)
-Bu dosyalar şu an `claude/gifted-dirac-i4og9i` dalında. Zamanlanmış görevler çalışırken bu dalı kendileri açar. `/ekip` komutunun her yeni oturumda doğrudan görünmesi için dalı ana dala (main) birleştirmen gerekir.
+Dosyalar deponun varsayılan dalında. Zamanlanmış görevler ve `/ekip` komutu her yeni oturumda doğrudan buradan okur.
