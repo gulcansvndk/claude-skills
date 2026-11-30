@@ -4,7 +4,6 @@
 > Bir şey değişirse yalnızca bu dosyayı güncelle, projelerdeki eski sürümü yenisiyle değiştir.
 
 ## Açık kalan bilgiler
-- [ ] Cuma canlı yayınının saati (PT)
 - [ ] Türkçe Dünya Sheets teslim saati "Salı 15:00" — PT mi, TSİ mi?
 - [ ] Sponsorluk paket fiyatları (Media Kit'te fiyat yok: "kapsam ve tarihe göre")
 
@@ -36,7 +35,7 @@
 | Format | Sıklık | Konu |
 |---|---|---|
 | YouTube analiz videosu | Haftada 2 (Perşembe ve Pazar yayın) | ABD ekonomisi, piyasalar, ABD siyaseti, Türkiye'ye etkileri |
-| YouTube canlı yayın | Haftada 1 — Cuma | Haftanın piyasaları, makro veri, hayat pahalılığı, soru-cevap |
+| YouTube canlı yayın | Haftada 1 — Cuma, ABD borsaları kapandıktan (13:00 PT / 16:00 ET) ve veriler netleştikten sonra. Türkiye'de Cuma gece yarısı civarı (kışın 00:00 TSİ, yazın 23:00 TSİ) | Haftanın piyasaları, makro veri, hayat pahalılığı, soru-cevap |
 | YouTube Shorts | Haftada 4–6 | Video ve canlı yayınlardan kesitler, tek veri tek mesaj |
 | Türkçe Dünya programı | Haftada 1 — Çarşamba yayın | Gündem ve ekonomi haberleri (Sheets Salı 15:00 teslim) |
 | Bülten (Substack) | Haftalık | "U.S. Macro & Policy Brief" |

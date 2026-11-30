@@ -24,7 +24,7 @@
 | 02 | Makro Takvim Analisti | Haftanın veri takvimini ve yayın konularını çıkarır | Pazar 16:00 |
 | 03 | Araştırmacı & Doğrulayıcı | Her rakamı birincil kaynaktan doğrular | Senaryodan önce |
 | 04 | Senarist | Uzun video senaryosu yazar | Salı ve Perşembe çekimden önce |
-| 05 | Canlı Yayın Prodüktörü | Cuma yayın akışı + yayın sonrası paketi | Cuma, yayından ~6 saat önce |
+| 05 | Canlı Yayın Prodüktörü | Cuma yayın akışı + yayın sonrası paketi | Cuma sabah taslak · 13:00 PT kapanış sonrası güncelleme |
 | 06 | Shorts Üreticisi | Uzun video/canlı yayından Shorts çıkarır | Yayından sonraki gün |
 | 07 | YouTube Paketleme | Başlık, thumbnail metni, açıklama, bölümler | Senaryo bitince |
 | 08 | Editör Brifi Yazarı | Serbest editöre brif ve revizyon notu yazar | Çekim günü + revizyon günü |
@@ -72,7 +72,7 @@ YAYIN + 24 saat → 10 Topluluk → [SEN onay] → 02 Makro'ya izleyici sorular�
 | Salı | 07:00 CEO · TD paketi onay → **Sheets 15:00** | **Video 1 çekim** → Editör Brifi (bazı haftalar Video 2 de) |
 | Çarşamba | 07:00 CEO · **Türkçe Dünya yayında** · Araştırmacı → Senarist (Video 2) | Video 1 revizyon notu |
 | Perşembe | **Video 1 yayında** · 07:00 CEO | **Video 2 çekim** → Editör Brifi · Topluluk (Pazar videosu) |
-| Cuma | 07:00 CEO · Canlı Yayın Prodüktörü (yayından ~6 saat önce) | **CANLI** · Video 1 Shorts + Sosyal Medya |
+| Cuma | 07:00 CEO · 08:00 Canlı Yayın taslağı · Video 1 Shorts + Sosyal Medya | 13:00 borsa kapanışı → piyasa tablosu güncelleme → **CANLI** |
 | Cumartesi | — | Video 2 revizyon notu · canlı yayın Shorts |
 | Ayın 1'i / 15'i | Finans & Operasyon | — |
 | Ayın 1'i / 15'i | Finans & Operasyon | — |

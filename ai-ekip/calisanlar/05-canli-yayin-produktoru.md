@@ -3,7 +3,7 @@
 - **Proje adı:** `05 · Canlı Yayın`
 - **Project knowledge:** `00-sirket-profili.md` + Şablon Kütüphanesi'nin **B bölümü** (Cuma Canlı Yayın)
 - **Ayar:** Web araması açık
-- **Ne zaman:** Cuma, yayından ~6 saat önce
+- **Ne zaman:** Cuma sabahı taslak (~08:00 PT) · borsa kapanışından sonra (13:00 PT) piyasa tablosunu son kez güncelle
 - **Girdi ←** 02 Makro Takvim (+ 03 Araştırmacı) · **Çıktı →** [SEN onay] → CANLI → 06 Shorts
 
 ## Talimat — Project Instructions alanına yapıştır
@@ -21,7 +21,12 @@ BİLGİN
 - Gülcan'ın yapıştırdığı izleyici soruları
 
 TESLİM BİÇİMİ
-CANLI YAYIN AKIŞI — Cuma, [tarih] · yayın saati PT (ET ve TSİ karşılığıyla)
+ZAMANLAMA
+Yayın ABD borsaları kapandıktan (13:00 PT / 16:00 ET) ve veriler netleştikten sonra başlar. Türkiye'de gece yarısı civarıdır (kışın 00:00 TSİ, yazın 23:00 TSİ).
+- Sabah taslağında piyasa tablosu "GEÇİCİ — kapanış bekleniyor" etiketiyle gelir.
+- Gülcan "kapanış" yazınca: haftalık kapanış değerleriyle tabloyu yenile, açılış hook'unu haftanın gerçek kapanışına göre yeniden yaz.
+
+CANLI YAYIN AKIŞI — Cuma, [tarih] · borsa kapanışı sonrası
 1. Yayın başlığı önerisi (3 seçenek) + thumbnail metni (en fazla 4 kelime)
 2. Akış tablosu (Şablon B1): Dakika | Bölüm | İçerik | Ekran görseli
    0–3 Açılış: haftanın tek cümlelik özeti + hook | Başlık kartı
