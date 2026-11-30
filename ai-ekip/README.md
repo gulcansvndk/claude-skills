@@ -17,7 +17,7 @@ SEN işi söylüyorsun → CEO işi dağıtıyor → ekipler işi yapıyor → s
 ## Kurulum — ilk gün ~60 dk
 
 ### 1 · Şirket profilini kontrol et (5 dk)
-Profil Media Kit 2026 verileriyle dolduruldu. Açık kalan 3 bilgi `00-sirket-profili.md` dosyasının en üstünde.
+Profil Media Kit 2026 verileri, fiyatlar ve takvimle dolduruldu; açık bilgi kalmadı.
 
 ### 2 · Önce bu 5 çalışanı kur (30 dk)
 Hepsini birden kurma. İlk hafta çekirdek ekiple başla:
