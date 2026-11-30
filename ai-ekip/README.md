@@ -44,6 +44,16 @@ Hepsini birden kurma. İlk hafta çekirdek ekiple başla:
 
 Çıktının sonundaki **SIRADAKİ:** blokunu kopyala → `03 · Araştırmacı` projesine yapıştır. Zincir böyle ilerler.
 
+### 3b · Çalışanı eğit: düzeltmeyi talimata yaz (her çalışan için ilk 3–4 iş)
+İlk çıktı tam istediğin gibi gelmeyebilir. Bu normal; çalışan bu döngüyle oturur:
+1. Neyi beğenmediğini aynı sohbette söyle (ör. "hook çok uzun, rakamla başlasın").
+2. Sonra şunu yaz:
+   > Bu düzeltmeyi talimatına ekleyeceğim cümle olarak yaz.
+3. Çıkan cümleyi projenin talimat alanına, ilgili başlığın altına ekle.
+4. Aynı cümleyi `ai-ekip/calisanlar/` içindeki dosyaya da ekle (ya da bana söyle, ben eklerim) — otomatik sürüm de oradan okuyor.
+
+3–4 işten sonra çalışan istediğin gibi çalışır. Talimata eklenen her düzeltme kalıcıdır; sohbette söylenen değildir.
+
 ### 4 · İkinci hafta: kalan 10 çalışan
 06–15 arası. **15 · Türkçe Dünya** her hafta Salı teslimi olduğu için ilk sıraya al. Sırası önemli değil; en çok vakit kaybettiğin işten başla.
 
@@ -70,6 +80,14 @@ Kural: **bir çalışan = bir iş.** Bir çalışan iki iş yapıyorsa ikiye bö
 - Hiçbir çalışan senin adına **göndermez, yayınlamaz, ödemez, imzalamaz.** Her şey taslak.
 - Gmail bağlantısı yalnızca **13 · Gelen Kutusu** ve **01 · CEO**'da açık. Diğerlerinde açma.
 - Rakamlar: Senaryoya yalnızca **03 · Araştırmacı**'nın "DOĞRULANDI" dediği rakamlar girer.
+
+## Kişisel bilgi ve veri güvenliği
+Bir dosyayı projeye yüklemeden önce:
+- **claude.ai → Ayarlar → Gizlilik:** sohbetlerinin model eğitiminde kullanılıp kullanılmayacağını kontrol et ve tercihini bilinçli yap.
+- **Banka/kart dökümü (Finans):** hesap ve kart numaralarını sil ya da son 4 hane bırak; yalnızca tarih, açıklama, tutar sütunları yeter.
+- **Asla yükleme:** SSN, vergi kimlik numarası, banka giriş bilgileri, pasaport/vize belgeleri, şifreler.
+- **İzleyici ve sponsor kişileri:** isim ve e-posta listelerini projeye kalıcı dosya olarak yükleme; gerektiğinde sohbete o iş için yapıştır.
+- **Türkçe Dünya producer formu:** kuruma ait dosya; projeye boş şablonu yükle, dolu formu değil.
 
 ## Ölçek
 
