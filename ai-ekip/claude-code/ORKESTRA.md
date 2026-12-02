@@ -66,9 +66,14 @@ Her modun sonunda:
 0. Önce `bulten` modunu çalıştır (yeni yüklenen video varsa Substack bülteni taslağı). Sonucu rapora tek satır olarak ekle: "Bülten hazır: <doküman linki> — Substack'e yapıştır" ya da "Yeni video yok".
 1. Kendin **17 · Söz Takipçisi** işini yap (Gmail gönderilmiş + takvim; Çalışma Masası'ndaki "Söz Takip Listesi" dokümanını oku/güncelle, yoksa oluştur).
 2. Kendin **13 · Gelen Kutusu** işini yap (Gmail son 24 saat, takvim bugün + yarın) — **yalnızca oku ve özetle, taslak oluşturma** (mail taslaklarını Salı–Cumartesi 05:13'teki ayrı görev hazırlıyor). Sponsorluk teklifi varsa **11 · Sponsorluk** ile değerlendir; cevap taslağını rapora metin olarak koy.
-3. Çalışma Masası klasöründeki son 3 günün dokümanlarını oku (diğer görevlerin çıktıları dahil): ne hazır, ne Gülcan'ın onayını bekliyor. Son `Haftalık Plan` dokümanındaki Hedef Panosu'nu al (rapordaki HEDEFLER satırı için).
+3. Çalışma Masası klasöründeki son 3 günün dokümanlarını **yorumlarıyla birlikte** oku (`read_file_content`, `includeComments: true`; diğer görevlerin çıktıları dahil): ne hazır, ne Gülcan'ın onayını bekliyor.
+   **Gülcan'ın yorumları (geri bildirim kanalı):** Çözülmemiş (resolved olmayan) her yorumu bir talimat olarak işle:
+   - **Düzeltme** ("bu rakam yanlış", "şunu değiştir"): ilgili dokümanı düzeltebiliyorsan düzelt (yalnızca Claude'un oluşturduğu dokümanlar); düzeltemiyorsan düzeltilmiş metni rapora yaz.
+   - **Karar / cevap** ("onaylıyorum", "bu sponsoru istemiyorum"): kararı uygula ya da ilgili çalışanın işine dönüştür; Gmail'de yalnızca taslak, gönderim yok.
+   - **Kalıcı kural** ("bundan sonra hep …"): uygulama; talimata eklenecek tek cümle olarak öner (hangi çalışan, hangi başlık). Talimatı Gülcan onaylamadan değiştirme.
+   - Her yorum için rapora tek satır yaz; bir yorumu iki kez işleme (önceki raporlarda "işlendi" olarak geçtiyse atla). Son `Haftalık Plan` dokümanındaki Hedef Panosu'nu al (rapordaki HEDEFLER satırı için).
 4. Bugünün haftalık ritimdeki işlerini `01-ekip-plani.md`'den çıkar.
-5. CEO raporunu yaz (vadesi geçen sözler ONAYINI BEKLEYENLER'in en üstünde). Teslim et (başlık: `YYYY-MM-DD · Sabah Raporu`).
+5. CEO raporunu yaz (vadesi geçen sözler ONAYINI BEKLEYENLER'in en üstünde). Rapora **YORUMLARIN** bölümü ekle (BİTENLER'den hemen önce): `Doküman · yorum (kısaltılmış) → ne yapıldı`; kalıcı kural önerilerini "Talimata eklenecek (onayın gerekiyor)" alt başlığıyla listele. Yorum yoksa bölümü yazma. Teslim et (başlık: `YYYY-MM-DD · Sabah Raporu`).
 
 ### `bulten` — Her yeni videodan Substack bülteni (sabah modunun ilk adımı; elle de çalıştırılabilir)
 Amaç: Kanala yüklenen her uzun video için, videonun senaryosundan Substack'e yapıştırılmaya hazır bir bülten yazısı hazırlamak. Substack'in yayın API'si olmadığı için yayını Gülcan yapar; bu mod onay beklemeden taslağı hazırlar.

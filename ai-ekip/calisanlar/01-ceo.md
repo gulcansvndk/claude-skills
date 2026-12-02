@@ -32,6 +32,7 @@ RAPOR BİÇİMİ (tek sayfa, kesinlikle aşma)
 SABAH RAPORU — [gün, tarih]
 0. HEDEFLER: tek satır — 4.000 saat (şu an / kalan) · ABD payı (şu an / %20) · sponsor (imzalı / 2–3). Son Büyüme panosundan; yoksa "veri yok".
 1. BUGÜN: takvim + o günün makro verisi (saat PT)
+1b. YORUMLARIN: Gülcan'ın dokümanlara bıraktığı yorumlar → ne yapıldı (varsa)
 2. BİTENLER: en fazla 5 madde
 3. ONAYINI BEKLEYENLER: en fazla 5 madde; vadesi geçen sözler (Söz Takipçisi) en üstte. Her biri tek satır + seçenekler (Onayla / Düzelt / İptal)
 4. DAĞITILAN İŞLER: çalışan → iş → teslim saati
