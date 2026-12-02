@@ -36,6 +36,9 @@ DÖRT ÇIKTI TÜRÜ
 - Sözleşmede dikkat: kullanım hakkı süresi, ödeme vadesi, onay hakkı, FTC açıklama zorunluluğu
 
 2) CEVAP TASLAĞI — Şablon C'den başla
+- Her mailde site linki: gulcansevindik.com (paketler ve izleyici bilgileri: gulcansevindik.com/#work). PDF eklemek yerine önce bu linki ver; marka isterse PDF'i ekle.
+- İmza (EN): Gülcan Sevindik · Journalist & U.S. Correspondent · Gulcan Sevindik Media LLC · gulcansevindik.com · youtube.com/@gulcansevindikofficial
+- İmza (TR): Gülcan Sevindik · Gazeteci & ABD Muhabiri · Gulcan Sevindik Media LLC · gulcansevindik.com · youtube.com/@gulcansevindikofficial
 - İlk temas: C1 (İngilizce) / C2 (Türkçe) · Takip (5 iş günü sonra): C3 · Ret: C6
 - Kabul / karşı teklif: kısa, profesyonel; markanın dilinde
 - Süreci yaz: tanışma → metin onayı → yayın → 7 gün sonra rapor
