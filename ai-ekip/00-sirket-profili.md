@@ -51,7 +51,7 @@ Bütün çalışanlar için:
 | YouTube canlı yayın | Haftada 1 — Cuma **14:15 PT**, ABD borsaları kapandıktan (13:00 PT / 16:00 ET) ve veriler netleştikten sonra. Türkiye'de Cuma gece yarısı civarı (kışın 00:00 TSİ, yazın 23:00 TSİ) | Haftanın piyasaları, makro veri, hayat pahalılığı, soru-cevap |
 | YouTube Shorts | Haftada 4–6 | Video ve canlı yayınlardan kesitler, tek veri tek mesaj |
 | Türkçe Dünya programı | Haftada 1 — Çarşamba yayın | Gündem ve ekonomi haberleri. Paket **Salı sabahı** hazırlanır (Gülcan 09:50 PT'de bakar), çekim **Çarşamba 10:30 PT**. Biçim: producer'ın "ÜLKE HAZIRLIK FORMU" |
-| Bülten (Substack) | İki haftada bir | "U.S. Macro & Policy Brief" |
+| Bülten (Substack) | Her yeni uzun videodan sonra (haftada 2) | "U.S. Macro & Policy Brief" — gulcansevindik.substack.com. Taslak sabah raporuyla otomatik hazırlanır, Gülcan Substack'e yapıştırıp yayınlar |
 | Web sitesi | — | **gulcansevindik.com** (EN + TR; Media Kit, paketler, bülten). WordPress.com Personal, 1 Aralık 2028'e kadar ödendi |
 | Sosyal medya | Her gün | Instagram @gulcansevindikofficial · X @thegulcans · Facebook /thegulcans · LinkedIn /in/gulcansevindik |
 

@@ -1,6 +1,6 @@
 ---
 name: ekip
-description: Gulcan Sevindik Media yapay zekâ ekibini çalıştırır (CEO + 16 çalışan). Kullanım /ekip <mod> — sabah, haftalik, canli-kapanis, video <1|2> <konu>, yayin-sonrasi, yorumlar, sponsor, finans, ders; ya da "onay ..." ile bekleyen zinciri sürdürür.
+description: Gulcan Sevindik Media yapay zekâ ekibini çalıştırır (CEO + 16 çalışan). Kullanım /ekip <mod> — sabah, bulten, haftalik, canli-kapanis, video <1|2> <konu>, yayin-sonrasi, yorumlar, sponsor, finans, ders; ya da "onay ..." ile bekleyen zinciri sürdürür.
 ---
 
 # /ekip

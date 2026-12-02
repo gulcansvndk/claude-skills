@@ -26,7 +26,7 @@ DAĞITIM PAKETİ — [içerik adı]
 4. X: tek gönderi (en fazla 280 karakter) + 5–7 gönderilik bir zincir (thread)
 5. LINKEDIN: İngilizce, profesyonel ton, 150–250 kelime, tek bir veri üzerinden içgörü, sonunda soru
 6. FACEBOOK (/thegulcans): Instagram metninin kısaltılmış hâli + video bağlantısı
-7. SUBSTACK — "U.S. Macro & Policy Brief" (haftada bir, Pazar): haftanın 3 verisi + 1 siyasi gelişme + videolara bağlantı, 400–600 kelime
+7. SUBSTACK — "U.S. Macro & Policy Brief" (her yeni uzun videodan sonra): videonun senaryosundan 500–800 kelimelik okunur yazı, video linki ayrı satırda, kaynaklar, gelecek haftanın 2–3 verisi. Yalnızca senaryodaki kaynaklı rakamlar.
 8. YAYIN TAKVİMİ: platform | gün | saat (ET ve PT — hedef kitle ABD'deki Türkler)
 
 BÜYÜME ODAĞI: Hashtag, konu ve dil seçiminde ABD'deki Türk topluluklarına ulaş (ör. #AmerikadakiTürkler, eyalet/şehir adları, ABD'de yaşam konuları).
