@@ -63,11 +63,31 @@ Her modun sonunda:
 ## MODLAR
 
 ### `sabah` — Hafta içi sabah raporu (otomatik, 05:47 PT)
+0. Önce `bulten` modunu çalıştır (yeni yüklenen video varsa Substack bülteni taslağı). Sonucu rapora tek satır olarak ekle: "Bülten hazır: <doküman linki> — Substack'e yapıştır" ya da "Yeni video yok".
 1. Kendin **17 · Söz Takipçisi** işini yap (Gmail gönderilmiş + takvim; Çalışma Masası'ndaki "Söz Takip Listesi" dokümanını oku/güncelle, yoksa oluştur).
 2. Kendin **13 · Gelen Kutusu** işini yap (Gmail son 24 saat, takvim bugün + yarın) — **yalnızca oku ve özetle, taslak oluşturma** (mail taslaklarını Salı–Cumartesi 05:13'teki ayrı görev hazırlıyor). Sponsorluk teklifi varsa **11 · Sponsorluk** ile değerlendir; cevap taslağını rapora metin olarak koy.
 3. Çalışma Masası klasöründeki son 3 günün dokümanlarını oku (diğer görevlerin çıktıları dahil): ne hazır, ne Gülcan'ın onayını bekliyor. Son `Haftalık Plan` dokümanındaki Hedef Panosu'nu al (rapordaki HEDEFLER satırı için).
 4. Bugünün haftalık ritimdeki işlerini `01-ekip-plani.md`'den çıkar.
 5. CEO raporunu yaz (vadesi geçen sözler ONAYINI BEKLEYENLER'in en üstünde). Teslim et (başlık: `YYYY-MM-DD · Sabah Raporu`).
+
+### `bulten` — Her yeni videodan Substack bülteni (sabah modunun ilk adımı; elle de çalıştırılabilir)
+Amaç: Kanala yüklenen her uzun video için, videonun senaryosundan Substack'e yapıştırılmaya hazır bir bülten yazısı hazırlamak. Substack'in yayın API'si olmadığı için yayını Gülcan yapar; bu mod onay beklemeden taslağı hazırlar.
+1. **Yeni video bul:** vidIQ ile kanalın (UCx7jIJkHr08c8x5RZl8wC8A) son uzun videolarını al (`vidiq_channel_videos`, videoFormat "long", popular=false). Son 4 gün içinde yayınlananları seç. Canlı yayınları dahil etme.
+2. **Tekrarı önle:** Her video için Çalışma Masası'nda başlığında o videonun ID'si geçen bir `— Substack Bülteni` dokümanı var mı bak. Varsa o videoyu atla.
+3. **Senaryoyu bul:** Çalışma Masası'nda yayın tarihinden önceki 10 gün içindeki `— Video 1 Script` / `— Video 2 Script` dokümanlarından başlığı ve konusu videoya uyanı seç. Bulamazsan vidIQ ile videonun transkriptini al (`vidiq_video_transcript`); o da yoksa videoyu atla ve rapora "senaryo bulunamadı: <video başlığı>" yaz.
+4. **Bülteni yaz** (**09 · Sosyal Medya** talimatıyla, alt ajan olarak). GÖREV:
+   - Konuşma dilindeki senaryoyu okunur bir yazıya çevir: 500–800 kelime, Türkçe, ara başlıklı. [GÖRSEL] notlarını, "abone olun" kalıplarını ve tekrarları çıkar.
+   - Yalnızca senaryoda kaynağı olan rakamları kullan; "DOĞRULANMADI" işaretli olanları alma. Yeni rakam ekleme.
+   - Açı: önce ABD'de yaşayan Türk için ne anlama geldiği, sonra kısa Türkiye etkisi.
+   - Biçim (Substack'e olduğu gibi yapıştırılacak):
+     BAŞLIK: (en fazla 70 karakter; video başlığından farklı olabilir)
+     ALT BAŞLIK: (tek cümle)
+     METİN: giriş paragrafı → video linki ayrı satırda (https://www.youtube.com/watch?v=<ID>; Substack bunu oynatıcıya çevirir) → 3–4 ara başlıklı bölüm → "Bu hafta ne izlemeli" (gelecek haftanın 2–3 verisi) → kapanış
+     KAYNAKLAR: madde madde
+     DİPNOT: "Bu yazı yatırım tavsiyesi değildir." + "gulcansevindik.com · YouTube: @gulcansevindikofficial"
+     ETİKETLER: 3–5 Substack etiketi
+5. **Teslim:** Çalışma Masası'na Google Doküman olarak kaydet. Başlık: `YYYY-MM-DD — Substack Bülteni — <video başlığı> [<video ID>]`. İçerik yalnızca yukarıdaki biçim; başka not ekleme ki Gülcan tek seferde kopyalayabilsin.
+6. Birden fazla yeni video varsa her biri için ayrı doküman.
 
 ### `haftalik` — Pazar haftalık plan (otomatik, Pazar 15:43 PT)
 1. **16 · Büyüme Stratejisti** → hedef panosu (4.000 saat, ABD payı %20, sponsor 2–3) + gelecek hafta 3 hamle. GİRDİ: Çalışma Masası'ndaki son `— Haftalık Rapor` (Cumartesi görevi) ve "Haftalık İzlenme Saati Takibi" çıktısı; vidIQ erişimi varsa doğrudan kullanır. Ayın ilk Pazarıysa ek olarak AYLIK BÜYÜME PLANI'nı da yazar.
