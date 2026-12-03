@@ -12,7 +12,7 @@
 - **Şirket:** Gulcan Sevindik Media LLC, San Diego, Kaliforniya.
 - **Saat dilimi:** Pacific Time (PT). Bütün saatler PT yazılır; gerektiğinde ET ve TSİ karşılığı parantez içinde verilir.
 
-## Basın, akademik yayınlar ve üyelikler
+## Basın yansımaları ve akademik yayınlar
 Sitede: gulcansevindik.com/press (EN) · gulcansevindik.com/tr/basin (TR)
 | Tür | Yayın | Tarih | Link |
 |---|---|---|---|
@@ -22,7 +22,6 @@ Sitede: gulcansevindik.com/press (EN) · gulcansevindik.com/tr/basin (TR)
 | Akademik | Hampton Global Business Review — "Shift in the Global Monetary Order: The Impact of U.S. Debt Load, Reserve Searches in Japan and Europe, and Rising Gold on Emerging Markets (Turkey/TRY)" | 30 Kasım 2026 | hgbr.org/research_articles/shift-in-the-global-monetary-order-… |
 | Akademik | Global Business & Economics Journal — okul saldırıları, silah politikaları ve medya: ABD ve Türkiye | Kasım 2026 | gbej.org/articles/analysis-of-transnational-social-violence-… |
 
-Hakemlik: Hampton Global Business Review, Global Business & Economics Journal · Üyelik: Society of Professional Journalists (San Diego Pro Chapter, Mart 2026'dan beri).
 Kullanım: sponsor tekliflerinde ve basın yazışmalarında tek satırla ("Featured in LA Weekly and Tech Times; published in Hampton Global Business Review and Global Business & Economics Journal").
 
 ## Kanal — youtube.com/@gulcansevindikofficial
