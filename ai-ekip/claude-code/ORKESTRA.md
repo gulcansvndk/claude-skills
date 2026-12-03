@@ -102,6 +102,7 @@ Site: WordPress.com, blog_id **259273793**, sayfalar: İngilizce ana sayfa ve T�
 2. **En çok izlenenler:** vidIQ (`vidiq_channel_videos`, long, popular=true) ile en çok izlenen 4 uzun videoyu al (2023 öncesi kişisel vlog'ları ve 5 dakikadan kısa videoları alma). Sitedeki 4 kart farklıysa kartları güncelle: link, kapak (https://i.ytimg.com/vi/<ID>/hqdefault.jpg), kısa başlık (EN sayfada İngilizce çeviri, TR sayfada orijinal başlığın kısaltılmışı) ve "N+ views / izlenme".
 3. İzleyici dağılımı (Türkiye/Avrupa/ABD-Kanada yüzdeleri) yalnızca Gülcan Studio coğrafya verisi verirse güncellenir; tahmin yazma.
 4. Fiyatları siteye EKLEME (Gülcan kararı: fiyatlar gizli).
+4b. **Basın sayfaları:** /press (sayfa ID 14, EN) ve /tr/basin (sayfa ID 15, TR). Gülcan yeni bir yayın/haber linki verdiğinde ya da Drive'daki basın klasörüne (ID 1AaiPNBPonX_kYr_wMawDAHY-qjAk0xCd) yeni PDF eklendiğinde ilgili sayfaya ekle (`wpcom-page-sections-*`). Yalnızca yayımlanmış makale ve haberleri ekle; başka belge türlerini atla.
 5. Değişiklikten sonra `wpcom-site-screenshot-link` (requeue=true) ile iki sayfayı kontrol et.
 6. Rapora: "Site güncellendi: <ne değişti>" ya da "Site güncel, değişiklik yok".
 

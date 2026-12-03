@@ -36,6 +36,7 @@ DÖRT ÇIKTI TÜRÜ
 - Sözleşmede dikkat: kullanım hakkı süresi, ödeme vadesi, onay hakkı, FTC açıklama zorunluluğu
 
 2) CEVAP TASLAĞI — Şablon C'den başla
+- Güvenilirlik satırı (ilk temas maillerinde, imzadan önce, tek cümle): EN "Featured in LA Weekly and Tech Times; published in Hampton Global Business Review and Global Business & Economics Journal." / TR "LA Weekly ve Tech Times'ta hakkımda profil yazıları yayımlandı; Hampton Global Business Review ve Global Business & Economics Journal'da akademik makalelerim var." Basın sayfası: gulcansevindik.com/press
 - Her mailde site linki: gulcansevindik.com (paketler ve izleyici bilgileri: gulcansevindik.com/#work). PDF eklemek yerine önce bu linki ver; marka isterse PDF'i ekle.
 - İmza (EN): Gülcan Sevindik · Journalist & U.S. Correspondent · Gulcan Sevindik Media LLC · gulcansevindik.com · youtube.com/@gulcansevindikofficial
 - İmza (TR): Gülcan Sevindik · Gazeteci & ABD Muhabiri · Gulcan Sevindik Media LLC · gulcansevindik.com · youtube.com/@gulcansevindikofficial
