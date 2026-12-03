@@ -44,6 +44,9 @@ Claude Code'da (bu repoda) yaz:
 
 Zamanlanmış bir çalışmanın oturumunu açıp aynı yerde `onay ...` yazarak da devam ettirebilirsin.
 
+## Web sitesi bakımı (gulcansevindik.com)
+Siteyi ekip yönetir; admin paneline girmen gerekmez. Her sabah raporunda sitenin açık olup olmadığı tek satırla yazar. Ayın ilk iş günü abone/izlenme rakamları ve "en çok izlenenler" kartları otomatik güncellenir (fiyatlar gizli kalır). Başka bir değişiklik için Claude Code'a tek cümle yazman yeterli.
+
 ## Düzeltme ve cevap: doküman yorumları
 Raporlarda ya da herhangi bir ekip dokümanında yanlış, eksik ya da cevap gereken bir şey görürsen o satıra **Google Dokümanlar yorumu** bırak. Ertesi sabahki rapor son 3 günün yorumlarını okur, düzeltir ya da işe dönüştürür ve "YORUMLARIN" bölümünde ne yaptığını yazar. "Bundan sonra hep …" türü kalıcı kurallar onayına sunulur. Acil konular için doğrudan Claude Code sohbetine yaz.
 

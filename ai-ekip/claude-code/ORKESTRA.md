@@ -63,6 +63,7 @@ Her modun sonunda:
 ## MODLAR
 
 ### `sabah` — Hafta içi sabah raporu (otomatik, 05:47 PT)
+0a. **Site kontrolü:** `wpcom-site-screenshot-link` ile https://gulcansevindik.com/ (requeue=true) ve `wpcom-manage-site` get_status (wpcom_site "259273793"). Rapora tek satır: "Site: ✅ açık" ya da sorun. Ayın ilk iş günüyse ayrıca `site-bakim` modunu çalıştır.
 0. Önce `bulten` modunu çalıştır (yeni yüklenen video varsa Substack bülteni taslağı). Sonucu rapora tek satır olarak ekle: "Bülten hazır: <doküman linki> — Substack'e yapıştır" ya da "Yeni video yok".
 1. Kendin **17 · Söz Takipçisi** işini yap (Gmail gönderilmiş + takvim; Çalışma Masası'ndaki "Söz Takip Listesi" dokümanını oku/güncelle, yoksa oluştur).
 2. Kendin **13 · Gelen Kutusu** işini yap (Gmail son 24 saat, takvim bugün + yarın) — **yalnızca oku ve özetle, taslak oluşturma** (mail taslaklarını Salı–Cumartesi 05:13'teki ayrı görev hazırlıyor). Sponsorluk teklifi varsa **11 · Sponsorluk** ile değerlendir; cevap taslağını rapora metin olarak koy.
@@ -93,6 +94,16 @@ Amaç: Kanala yüklenen her uzun video için, videonun senaryosundan Substack'e 
      ETİKETLER: 3–5 Substack etiketi
 5. **Teslim:** Çalışma Masası'na Google Doküman olarak kaydet. Başlık: `YYYY-MM-DD — Substack Bülteni — <video başlığı> [<video ID>]`. İçerik yalnızca yukarıdaki biçim; başka not ekleme ki Gülcan tek seferde kopyalayabilsin.
 6. Birden fazla yeni video varsa her biri için ayrı doküman.
+
+### `site-bakim` — gulcansevindik.com aylık bakımı (ayın ilk iş günü, sabah modu içinde; elle de çalıştırılabilir)
+Site: WordPress.com, blog_id **259273793**, sayfalar: İngilizce ana sayfa ve Türkçe sayfa (/tr/). Gülcan siteyi düzenlemeyi ekibe bıraktı.
+**Kesin kural:** `wpcom-static-site-import` ile siteyi yeniden YÜKLEME (her şeyi siler). Yalnızca değişen bölümü düzenle: önce `docs({"topics":["edit-content"]})` rehberini oku, sonra sayfayı `wpcom-mcp-pages-list` / `wpcom-mcp-pages-get` ile bul ve `wpcom-page-sections-*` ya da `wpcom-mcp-pages-update` ile yalnızca ilgili bloğu değiştir.
+1. **Rakamlar:** vidIQ (`vidiq_channel_stats`, kanal UCx7jIJkHr08c8x5RZl8wC8A) ile abone sayısı, son 12 ay izlenme, video sayısı. Sitede aşağı yuvarlanmış "+"lı biçimde yaz (ör. 2,437 → "2,400+"; TR sayfada "2.400+"). Kaynak satırını "Source/Kaynak: YouTube Analytics, <Ay Yıl>" olarak güncelle. Yalnızca değişen rakamları güncelle.
+2. **En çok izlenenler:** vidIQ (`vidiq_channel_videos`, long, popular=true) ile en çok izlenen 4 uzun videoyu al (2023 öncesi kişisel vlog'ları ve 5 dakikadan kısa videoları alma). Sitedeki 4 kart farklıysa kartları güncelle: link, kapak (https://i.ytimg.com/vi/<ID>/hqdefault.jpg), kısa başlık (EN sayfada İngilizce çeviri, TR sayfada orijinal başlığın kısaltılmışı) ve "N+ views / izlenme".
+3. İzleyici dağılımı (Türkiye/Avrupa/ABD-Kanada yüzdeleri) yalnızca Gülcan Studio coğrafya verisi verirse güncellenir; tahmin yazma.
+4. Fiyatları siteye EKLEME (Gülcan kararı: fiyatlar gizli).
+5. Değişiklikten sonra `wpcom-site-screenshot-link` (requeue=true) ile iki sayfayı kontrol et.
+6. Rapora: "Site güncellendi: <ne değişti>" ya da "Site güncel, değişiklik yok".
 
 ### `haftalik` — Pazar haftalık plan (otomatik, Pazar 15:43 PT)
 1. **16 · Büyüme Stratejisti** → hedef panosu (4.000 saat, ABD payı %20, sponsor 2–3) + gelecek hafta 3 hamle. GİRDİ: Çalışma Masası'ndaki son `— Haftalık Rapor` (Cumartesi görevi) ve "Haftalık İzlenme Saati Takibi" çıktısı; vidIQ erişimi varsa doğrudan kullanır. Ayın ilk Pazarıysa ek olarak AYLIK BÜYÜME PLANI'nı da yazar.
