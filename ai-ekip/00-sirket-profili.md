@@ -12,6 +12,17 @@
 - **Şirket:** Gulcan Sevindik Media LLC, San Diego, Kaliforniya.
 - **Saat dilimi:** Pacific Time (PT). Bütün saatler PT yazılır; gerektiğinde ET ve TSİ karşılığı parantez içinde verilir.
 
+## Basın yansımaları ve akademik yayınlar
+Sitede: gulcansevindik.com/press (EN) · gulcansevindik.com/tr/basin (TR)
+| Tür | Yayın | Tarih | Link |
+|---|---|---|---|
+| Profil | LA Weekly — "The Rise of a Digital Correspondent: Gülcan Sevindik" | Kasım 2026 | laweekly.com/the-rise-of-a-digital-correspondent-gulcan-sevindik/ |
+| Profil | Tech Times — "Data Visualization and Global Reporting: Gülcan Sevindik" (Carl Williams) | 23 Kasım 2026 | techtimes.com/articles/331318/20261123/data-visualization-global-reporting-gulcan-sevindik.htm |
+| Akademik | Hampton Global Business Review — "Shift in the Global Monetary Order: The Impact of U.S. Debt Load, Reserve Searches in Japan and Europe, and Rising Gold on Emerging Markets (Turkey/TRY)" | 30 Kasım 2026 | hgbr.org/research_articles/shift-in-the-global-monetary-order-… |
+| Akademik | Global Business & Economics Journal — okul saldırıları, silah politikaları ve medya: ABD ve Türkiye | Kasım 2026 | gbej.org/articles/analysis-of-transnational-social-violence-… |
+
+Kullanım: sponsor tekliflerinde ve basın yazışmalarında tek satırla ("Featured in LA Weekly and Tech Times; published in Hampton Global Business Review and Global Business & Economics Journal").
+
 ## Kanal — youtube.com/@gulcansevindikofficial
 **Konu:** ABD ekonomisi, piyasaları ve politikası üzerine Türkçe haber analizi. Fed kararlarından Wall Street'e, Washington'dan Türkiye'ye etkilerine.
 
