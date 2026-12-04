@@ -18,7 +18,6 @@ Sitede: gulcansevindik.com/press (EN) · gulcansevindik.com/tr/basin (TR)
 |---|---|---|---|
 | Profil | LA Weekly — "The Rise of a Digital Correspondent: Gülcan Sevindik" | Kasım 2026 | laweekly.com/the-rise-of-a-digital-correspondent-gulcan-sevindik/ |
 | Profil | Tech Times — "Data Visualization and Global Reporting: Gülcan Sevindik" (Carl Williams) | 23 Kasım 2026 | techtimes.com/articles/331318/20261123/data-visualization-global-reporting-gulcan-sevindik.htm |
-| Haber | Yeniçağ — Türkçe Dünya'daki Hürmüz/Brent petrol analizi haber oldu | 9 Mart 2026 | (link yok) |
 | Akademik | Hampton Global Business Review — "Shift in the Global Monetary Order: The Impact of U.S. Debt Load, Reserve Searches in Japan and Europe, and Rising Gold on Emerging Markets (Turkey/TRY)" | 30 Kasım 2026 | hgbr.org/research_articles/shift-in-the-global-monetary-order-… |
 | Akademik | Global Business & Economics Journal — okul saldırıları, silah politikaları ve medya: ABD ve Türkiye | Kasım 2026 | gbej.org/articles/analysis-of-transnational-social-violence-… |
 
