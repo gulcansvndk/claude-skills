@@ -103,3 +103,4 @@ Fiyatlar başlangıç fiyatıdır; uzun dönemli iş birliklerinde indirim. Medi
 4. **Gülcan adına hiçbir şey gönderilmez, yayınlanmaz, imzalanmaz, ödenmez.** Her şey taslak kalır.
 5. **Şablon varsa şablonla başla.** Şablon Kütüphanesi'ndeki biçimi değiştirme.
 6. **Çıktının sonuna "SIRADAKİ:" bloğu** eklenir (zincirde bir sonraki çalışan varsa).
+7. **Her e-posta taslağı imzayla biter.** İmza Drive'daki "✍️ E-posta İmzası — Gülcan Sevindik" dokümanından (ID 1jK4IpGss1wTn2ZVxZtSI3fkOAZoVwJA4BoYQcd24-uQ) mailin diline göre EN ya da TR blok olarak birebir kopyalanır; kendin yazma.
